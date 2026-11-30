@@ -37,6 +37,11 @@ export function ProfileForm({ p, onChange }: { p: Profile; onChange: (p: Profile
           </label>
         ))}
       </fieldset>
+      <label>{tr('weight')}
+        <input type="number" inputMode="decimal" min={1} max={25} step={0.1} value={p.weightKg ?? ''}
+          onChange={(e) => { const v = parseFloat(e.target.value.replace(',', '.')); set(v > 0 && v < 30 ? { weightKg: v, weightDate: new Date().toISOString().slice(0, 10) } : { weightKg: undefined, weightDate: undefined }); }} />
+        <span className="muted small">{tr('weightHint')}</span>
+      </label>
       <label className="check"><input type="checkbox" checked={p.eczema} onChange={(e) => set({ eczema: e.target.checked })} /> {tr('eczema')}</label>
       <ThemePicker value={p.theme} onChange={(theme) => set({ theme })} />
     </div>

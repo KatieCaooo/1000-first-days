@@ -14,6 +14,25 @@ export interface Stage {
   id: string; from: number; to: number; title: L10n; headline: L10n; claims: string[];
   /** Variant without formula amounts, shown when the baby is breastfed. */
   breast?: { headline: L10n; claims: string[] };
+  /** "Your baby's day": concrete amounts per stage, each row cited. */
+  plan: PlanRow[];
+}
+
+export type PlanKey = 'milk' | 'feeds' | 'enough' | 'hunger' | 'solids' | 'ready' | 'drinks' | 'meals' | 'amount' | 'portion'
+  | 'texture' | 'foods' | 'method' | 'seasoning' | 'water' | 'milestone';
+export interface PlanRow { k: PlanKey; for: 'all' | 'breast' | 'formula'; text: L10n; claims: string[]; calc?: 'perKg' }
+
+/** Rows for this baby: mixed feeding sees both breast and formula rows; no profile sees everything. */
+export function planFor(stage: Stage, feeding: Feeding | undefined): PlanRow[] {
+  return stage.plan.filter((r) => r.for === 'all' || !feeding || feeding === 'mixed' || r.for === feeding);
+}
+
+/** UK MLK-007: 150–200 ml per kg per day (end of week 1 to 6 months). US MLK-009: usually ≤ ~960 ml/day. */
+export const FORMULA_CAP_ML = 960;
+export function formulaPerDay(kg: number): { lo: number; hi: number; overCap: boolean } {
+  const r10 = (x: number) => Math.round(x / 10) * 10;
+  const lo = r10(150 * kg), hi = r10(200 * kg);
+  return { lo, hi, overCap: hi > FORMULA_CAP_ML };
 }
 
 /** Headline + citations for a stage, using the breastfed variant when it applies. */

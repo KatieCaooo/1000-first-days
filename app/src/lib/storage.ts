@@ -5,6 +5,8 @@ export type Theme = 'blue' | 'pink' | 'mint';
 export interface Profile {
   name: string; birthday: string; premature: boolean; dueDate?: string;
   feeding: Feeding; eczema: boolean; theme: Theme;
+  /** Optional latest weight, used only for the formula ml/kg calculation. */
+  weightKg?: number; weightDate?: string;
 }
 export interface Settings { lang: Lang; dark: 'auto' | 'light' | 'dark'; disclaimerVersion?: string }
 export interface FoodLog { id: string; date: string; food: string; amount: string; reaction: 'none' | 'mild' | 'doctor'; note: string; isNew: boolean }

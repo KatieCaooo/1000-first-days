@@ -482,3 +482,14 @@ Code in **`app/`** (see `app/README.md`). React + TypeScript + Vite PWA.
 - **Git:** repo initialised at project root, nothing committed yet. `.gitignore` excludes node_modules, dist, generated content, and source PDFs (link to official URLs instead of redistributing).
 - Tests: 23 passing; build clean (precache 20 entries).
 
+- **Hosting:** code on GitHub `KatieCaooo/1000-first-days` (private, branch `main`); Netlify deploys from GitHub on every push using `netlify.toml` (base `app`, `npm run build`, publish `dist`, Node 20; `sw.js` and the manifest are no-cache so updates reach users).
+
+### v0.3 (2026-11-30): weekly page redesign (user feedback: "repetitive, vague from week 19, sounds like AI")
+- **Problem:** the week page listed every claim overlapping the age, so long-running claims (0–52 wk) repeated every week; amounts (ml/g) were buried; headlines were terse fragments joined by "·".
+- **"Mỗi ngày của bé" card** (`plan` rows in `content/stages.json`): per stage, concrete milk per day, feeds, meals, amount per meal (VN QĐ 318 Bảng 8 + MHLW p.34 table), texture, foods, seasoning, water. Each row is 1–3 natural sentences that name the source in the text ("theo NHS Anh…", "Bộ Y tế VN đưa con số…") and carry source chips (one per country; tapping opens every fact behind it). Rows are filtered by feeding type (breast / formula / mixed = both).
+- **Writing rule:** natural parent-friendly sentences, no fragment lists; every sentence must be supported by a cited claim. Three unsourced phrases were removed in review (e.g. "frequent feeding brings in more milk").
+- **Formula calculator:** optional weight in the profile → "Bé 6,5 kg → khoảng 980–1300 ml/ngày" from UK 150–200 ml/kg/day, with an AAP ~960 ml/day warning when above it.
+- **Honesty about weeks:** official guidance is monthly, so the hero says "Tuần 3/4 của giai đoạn · Hướng dẫn chính thức chia theo tháng…", plus a "Sắp tới" card previewing the next stage.
+- **Details & sources:** only facts that start in this stage are shown; older ones are collapsed under "Vẫn áp dụng từ trước (n)".
+- Tests: 27 (plan rows cited, breastfed sees no formula rows, every stage from week 19 has ml/g amounts, per-kg maths).
+- `review/vi-review.csv` re-exported (now includes daily_plan rows).

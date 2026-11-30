@@ -128,3 +128,22 @@ label.check input { width: 22px; height: 22px; }
 @keyframes bob { 50% { transform: translateY(-6px); } }
 @media (prefers-reduced-motion: reduce) { .mascot { animation: none; } }
 :focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+
+/* Your baby's day */
+.plan h3 { margin: 0 0 8px; }
+.plan-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.plan-row { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 8px; align-items: start; }
+.plan-icon { font-size: 1.3rem; line-height: 1.4; }
+.plan-label { font-weight: 700; font-size: .85rem; color: var(--primary-strong, var(--primary)); display: flex; gap: 6px; align-items: center; }
+.plan-row p { margin: 2px 0 0; line-height: 1.55; }
+.plan-cites { display: inline-flex; flex-wrap: wrap; gap: 2px; vertical-align: middle; max-width: 100%; }
+.plan-cites .link-btn { padding: 0 2px; }
+.calc { margin-top: 6px; padding: 8px 10px; border-radius: 12px; background: var(--soft); }
+.calc p { margin: 4px 0 0; }
+.coming { border-style: dashed; }
+.coming p { margin: 4px 0 0; }
+.section-title { margin: 20px 4px 4px; font-size: 1rem; }
+
+.plan-row p, .headline { overflow-wrap: anywhere; }
+.page { min-width: 0; max-width: 100%; overflow-x: hidden; }
+.sheet-claim + .sheet-claim { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 12px; }

@@ -10,8 +10,8 @@
         "en": "First week"
       },
       "headline": {
-        "vi": "Bú theo nhu cầu · sữa công thức 30–60 ml mỗi CỮ, 8–12 cữ/ngày",
-        "en": "Feed on demand · formula 30–60 ml per FEED, 8–12 feeds a day"
+        "vi": "Tuần đầu tiên: bé bú nhiều cữ nhỏ, cứ đói là cho bú.",
+        "en": "The first week: lots of small feeds, whenever your baby is hungry."
       },
       "claims": [
         "MLK-001",
@@ -20,15 +20,75 @@
       ],
       "breast": {
         "headline": {
-          "vi": "Bú mẹ theo nhu cầu, nhất là những ngày đầu · để ý dấu hiệu đói (khóc là dấu hiệu muộn)",
-          "en": "Breastfeed on demand, especially in the early days · watch for hunger signs (crying is a late sign)"
+          "vi": "Tuần đầu tiên: cho bé bú mẹ bất cứ khi nào bé muốn.",
+          "en": "The first week: breastfeed whenever your baby wants."
         },
         "claims": [
           "MLK-013",
           "MLK-015",
           "MLK-001"
         ]
-      }
+      },
+      "plan": [
+        {
+          "k": "milk",
+          "for": "formula",
+          "text": {
+            "vi": "Mỗi cữ bé chỉ bú được khoảng 30–60 ml, cách nhau 2–3 tiếng, tức là 8–12 cữ một ngày. Nếu bé vẫn còn đói thì cho thêm (theo AAP và CDC, Mỹ).",
+            "en": "Each feed is only about 30–60 ml, every 2–3 hours, which comes to 8–12 feeds a day. If your baby still seems hungry, offer more (AAP and CDC, US)."
+          },
+          "claims": [
+            "MLK-005",
+            "MLK-006"
+          ]
+        },
+        {
+          "k": "milk",
+          "for": "breast",
+          "text": {
+            "vi": "Những ngày đầu, cho bé bú bất cứ lúc nào bé muốn hoặc khi mẹ thấy căng sữa.",
+            "en": "In the first days, feed whenever your baby wants or whenever your breasts feel full."
+          },
+          "claims": [
+            "MLK-013",
+            "MLK-001"
+          ]
+        },
+        {
+          "k": "enough",
+          "for": "all",
+          "text": {
+            "vi": "Bé bú đủ khi bé lên cân, có khoảng 6 tã ướt mỗi ngày (từ vài ngày sau sinh) và đi ngoài ít nhất một lần mỗi ngày.",
+            "en": "Your baby is getting enough if they're gaining weight, have about 6 wet nappies a day (from a few days after birth) and poo at least once a day."
+          },
+          "claims": [
+            "MLK-014"
+          ]
+        },
+        {
+          "k": "hunger",
+          "for": "all",
+          "text": {
+            "vi": "Bé đói thường sẽ cựa quậy, quay đầu tìm vú, há miệng hoặc mút tay. Khi bé khóc là bé đã đói lâu rồi, nên cho bú sớm hơn thế.",
+            "en": "Hungry babies get restless, turn their head looking for the breast, open their mouth or suck their fists. Crying is a late sign, so try to feed before that."
+          },
+          "claims": [
+            "MLK-015"
+          ]
+        },
+        {
+          "k": "solids",
+          "for": "all",
+          "text": {
+            "vi": "Bé chưa cần ăn gì ngoài sữa. WHO khuyên chỉ cho bú sữa đến khi bé tròn 6 tháng; Bộ Y tế cũng dặn không tự cho ăn sớm nếu bác sĩ không bảo.",
+            "en": "Your baby doesn't need anything but milk yet. WHO advises milk only until 6 months, and Vietnam's Ministry of Health says not to start early unless a doctor advises it."
+          },
+          "claims": [
+            "SOL-003",
+            "SOL-005"
+          ]
+        }
+      ]
     },
     {
       "id": "m1",
@@ -39,8 +99,8 @@
         "en": "1–2 months"
       },
       "headline": {
-        "vi": "Sữa công thức ~150–200 ml × kg mỗi NGÀY · cuối tháng 1: 90–120 ml mỗi CỮ",
-        "en": "Formula ~150–200 ml × kg per DAY · end of month 1: 90–120 ml per FEED"
+        "vi": "Bé bú đều hơn. Cuối tháng đầu mỗi cữ khoảng 90–120 ml.",
+        "en": "Feeds get more regular. By the end of month one, about 90–120 ml per feed."
       },
       "claims": [
         "MLK-007",
@@ -48,14 +108,74 @@
       ],
       "breast": {
         "headline": {
-          "vi": "Bú theo nhu cầu · đủ sữa: bé tăng cân, ~6 tã ướt/ngày",
-          "en": "Feed on demand · enough milk: weight gain, around 6 wet nappies a day"
+          "vi": "Bú mẹ theo nhu cầu. Tã ướt và cân nặng cho bạn biết bé bú đủ.",
+          "en": "Breastfeed on demand. Wet nappies and weight gain tell you it's enough."
         },
         "claims": [
           "MLK-013",
           "MLK-014"
         ]
-      }
+      },
+      "plan": [
+        {
+          "k": "milk",
+          "for": "formula",
+          "text": {
+            "vi": "Bé cần khoảng 150–200 ml sữa cho mỗi kg cân nặng, tính cho cả ngày (theo NHS Anh). Đến cuối tháng đầu, mỗi cữ thường khoảng 90–120 ml, cách nhau 3–4 tiếng (theo AAP, Mỹ).",
+            "en": "Babies need roughly 150–200 ml of formula per kg of body weight over the whole day (NHS, UK). By the end of the first month, a feed is usually about 90–120 ml, every 3–4 hours (AAP, US)."
+          },
+          "claims": [
+            "MLK-007",
+            "MLK-010"
+          ],
+          "calc": "perKg"
+        },
+        {
+          "k": "feeds",
+          "for": "formula",
+          "text": {
+            "vi": "Hãy nhìn tổng lượng sữa cả ngày thay vì từng cữ. Mỗi bé bú một khác: nếu bé khỏe và tăng cân đều thì chưa đạt con số tham khảo cũng không sao.",
+            "en": "Look at the total for the whole day rather than each feed. Every baby is different: if your baby is well and gaining weight, it's fine not to hit the guide number."
+          },
+          "claims": [
+            "MLK-004"
+          ]
+        },
+        {
+          "k": "milk",
+          "for": "breast",
+          "text": {
+            "vi": "Cứ cho bé bú mỗi khi bé có dấu hiệu đói, không cần đếm cữ hay canh giờ. Một cữ bú no không có nghĩa là bé sẽ ngủ lâu hơn đâu.",
+            "en": "Feed whenever your baby shows hunger signs; there's no need to count feeds or watch the clock. A big feed doesn't mean they'll go longer before the next one."
+          },
+          "claims": [
+            "MLK-013"
+          ]
+        },
+        {
+          "k": "enough",
+          "for": "all",
+          "text": {
+            "vi": "Bé bú đủ khi bé lên cân, có khoảng 6 tã ướt mỗi ngày và đi ngoài ít nhất một lần mỗi ngày trong những tuần đầu.",
+            "en": "Your baby is getting enough if they're gaining weight, have about 6 wet nappies a day and poo at least once a day in the first weeks."
+          },
+          "claims": [
+            "MLK-014"
+          ]
+        },
+        {
+          "k": "solids",
+          "for": "all",
+          "text": {
+            "vi": "Bé chưa cần ăn gì ngoài sữa. WHO khuyên chỉ cho bú sữa đến khi bé tròn 6 tháng; Bộ Y tế cũng dặn không tự cho ăn sớm nếu bác sĩ không bảo.",
+            "en": "Your baby doesn't need anything but milk yet. WHO advises milk only until 6 months, and Vietnam's Ministry of Health says not to start early unless a doctor advises it."
+          },
+          "claims": [
+            "SOL-003",
+            "SOL-005"
+          ]
+        }
+      ]
     },
     {
       "id": "m2-4",
@@ -66,8 +186,8 @@
         "en": "2–4 months"
       },
       "headline": {
-        "vi": "Nhịp bú dần ổn định · tối đa thường ~960 ml sữa công thức/NGÀY",
-        "en": "Feeding rhythm settles · formula usually ≤ ~960 ml per DAY"
+        "vi": "Nhịp bú dần ổn định. Sữa công thức thường không quá ~960 ml mỗi ngày.",
+        "en": "A feeding rhythm settles in. Formula is usually no more than ~960 ml a day."
       },
       "claims": [
         "MLK-003",
@@ -76,15 +196,87 @@
       ],
       "breast": {
         "headline": {
-          "vi": "Nhịp bú dần ổn định (từ ~6–8 tuần) · xem đủ sữa qua cân nặng, tã, tâm trạng của bé",
-          "en": "Feeding rhythm settles (from ~6–8 weeks) · judge enough milk by growth, nappies and mood"
+          "vi": "Nhịp bú dần ổn định. Bé vẫn chỉ cần sữa mẹ.",
+          "en": "A feeding rhythm settles in. Breast milk is still all your baby needs."
         },
         "claims": [
           "MLK-003",
           "MLK-002",
           "MLK-013"
         ]
-      }
+      },
+      "plan": [
+        {
+          "k": "milk",
+          "for": "formula",
+          "text": {
+            "vi": "Bé cần khoảng 150–200 ml sữa cho mỗi kg cân nặng, tính cho cả ngày (theo NHS Anh). Dù bé nặng bao nhiêu, AAP (Mỹ) khuyên thường không quá khoảng 960 ml mỗi ngày.",
+            "en": "Babies need roughly 150–200 ml of formula per kg of body weight over the whole day (NHS, UK). Whatever the weight, the AAP (US) says usually no more than about 960 ml a day."
+          },
+          "claims": [
+            "MLK-007",
+            "MLK-009"
+          ],
+          "calc": "perKg"
+        },
+        {
+          "k": "feeds",
+          "for": "formula",
+          "text": {
+            "vi": "Từ khoảng 6–8 tuần, giờ bú và lượng bú thường đều đặn hơn. Trong khoảng 2–4 tháng, nhiều bé không cần bú đêm nữa, nhưng mỗi bé một khác.",
+            "en": "From about 6–8 weeks, feeding times and amounts usually become more regular. Somewhere between 2 and 4 months many babies drop the middle-of-the-night feed, but it varies a lot."
+          },
+          "claims": [
+            "MLK-003",
+            "MLK-012"
+          ]
+        },
+        {
+          "k": "feeds",
+          "for": "formula",
+          "text": {
+            "vi": "Hãy nhìn tổng lượng sữa cả ngày thay vì từng cữ. Mỗi bé bú một khác: nếu bé khỏe và tăng cân đều thì chưa đạt con số tham khảo cũng không sao.",
+            "en": "Look at the total for the whole day rather than each feed. Every baby is different: if your baby is well and gaining weight, it's fine not to hit the guide number."
+          },
+          "claims": [
+            "MLK-004"
+          ]
+        },
+        {
+          "k": "milk",
+          "for": "breast",
+          "text": {
+            "vi": "Cứ cho bé bú mỗi khi bé có dấu hiệu đói, không cần đếm cữ hay canh giờ. Một cữ bú no không có nghĩa là bé sẽ ngủ lâu hơn đâu.",
+            "en": "Feed whenever your baby shows hunger signs; there's no need to count feeds or watch the clock. A big feed doesn't mean they'll go longer before the next one."
+          },
+          "claims": [
+            "MLK-013"
+          ]
+        },
+        {
+          "k": "enough",
+          "for": "all",
+          "text": {
+            "vi": "Để biết bé bú đủ chưa, hãy xem biểu đồ tăng trưởng, số tã ướt và tã bẩn, và tâm trạng của bé, hơn là đếm ml.",
+            "en": "To know if your baby is getting enough, look at the growth chart, wet and dirty nappies and their mood rather than counting ml."
+          },
+          "claims": [
+            "MLK-002"
+          ]
+        },
+        {
+          "k": "solids",
+          "for": "all",
+          "text": {
+            "vi": "Bé chưa cần ăn gì ngoài sữa. WHO khuyên chỉ cho bú sữa đến khi bé tròn 6 tháng; Bộ Y tế cũng dặn không tự cho ăn sớm nếu bác sĩ không bảo.",
+            "en": "Your baby doesn't need anything but milk yet. WHO advises milk only until 6 months, and Vietnam's Ministry of Health says not to start early unless a doctor advises it."
+          },
+          "claims": [
+            "SOL-003",
+            "SOL-005"
+          ]
+        }
+      ]
     },
     {
       "id": "m4-5",
@@ -95,13 +287,85 @@
         "en": "4–5 months"
       },
       "headline": {
-        "vi": "Chưa ăn dặm · bắt đầu để ý dấu hiệu sẵn sàng",
-        "en": "No solids yet · start watching for readiness signs"
+        "vi": "Vẫn chỉ cần sữa. Bắt đầu để ý xem bé đã sẵn sàng ăn dặm chưa.",
+        "en": "Still just milk. Start noticing whether your baby is getting ready for solids."
       },
       "claims": [
         "SOL-003",
         "SOL-002",
         "SOL-006"
+      ],
+      "plan": [
+        {
+          "k": "milk",
+          "for": "formula",
+          "text": {
+            "vi": "Bé cần khoảng 150–200 ml sữa cho mỗi kg cân nặng, tính cho cả ngày (theo NHS Anh). Dù bé nặng bao nhiêu, AAP (Mỹ) khuyên thường không quá khoảng 960 ml mỗi ngày.",
+            "en": "Babies need roughly 150–200 ml of formula per kg of body weight over the whole day (NHS, UK). Whatever the weight, the AAP (US) says usually no more than about 960 ml a day."
+          },
+          "claims": [
+            "MLK-007",
+            "MLK-009"
+          ],
+          "calc": "perKg"
+        },
+        {
+          "k": "feeds",
+          "for": "formula",
+          "text": {
+            "vi": "Hãy nhìn tổng lượng sữa cả ngày thay vì từng cữ. Mỗi bé bú một khác: nếu bé khỏe và tăng cân đều thì chưa đạt con số tham khảo cũng không sao.",
+            "en": "Look at the total for the whole day rather than each feed. Every baby is different: if your baby is well and gaining weight, it's fine not to hit the guide number."
+          },
+          "claims": [
+            "MLK-004"
+          ]
+        },
+        {
+          "k": "milk",
+          "for": "breast",
+          "text": {
+            "vi": "Cứ cho bé bú mỗi khi bé có dấu hiệu đói, không cần đếm cữ hay canh giờ. Một cữ bú no không có nghĩa là bé sẽ ngủ lâu hơn đâu.",
+            "en": "Feed whenever your baby shows hunger signs; there's no need to count feeds or watch the clock. A big feed doesn't mean they'll go longer before the next one."
+          },
+          "claims": [
+            "MLK-013"
+          ]
+        },
+        {
+          "k": "solids",
+          "for": "all",
+          "text": {
+            "vi": "Bé chưa cần ăn gì ngoài sữa. WHO khuyên chỉ cho bú sữa đến khi bé tròn 6 tháng; Bộ Y tế cũng dặn không tự cho ăn sớm nếu bác sĩ không bảo.",
+            "en": "Your baby doesn't need anything but milk yet. WHO advises milk only until 6 months, and Vietnam's Ministry of Health says not to start early unless a doctor advises it."
+          },
+          "claims": [
+            "SOL-003",
+            "SOL-005"
+          ]
+        },
+        {
+          "k": "ready",
+          "for": "all",
+          "text": {
+            "vi": "Bé sẵn sàng ăn dặm khi giữ được đầu vững, ngồi được khi có người đỡ, hay với lấy đồ ăn, nhìn người lớn ăn chăm chú và không còn đẩy thìa ra bằng lưỡi. Chưa có những dấu hiệu này thì cứ chờ thêm.",
+            "en": "Babies are ready for solids when they hold their head steady, sit with support, reach for food, watch you eat with interest and stop pushing the spoon out with their tongue. If you don't see these yet, wait a bit longer."
+          },
+          "claims": [
+            "SOL-006",
+            "SOL-002"
+          ]
+        },
+        {
+          "k": "drinks",
+          "for": "all",
+          "text": {
+            "vi": "Không cần cho bé uống nước ép hay nước điện giải: chúng không bổ sung gì, sữa vẫn là tốt nhất.",
+            "en": "No need for juice or electrolyte drinks: they add nothing, and milk is still best."
+          },
+          "claims": [
+            "SOL-008"
+          ]
+        }
       ]
     },
     {
@@ -113,12 +377,78 @@
         "en": "5–6 months"
       },
       "headline": {
-        "vi": "WHO: bắt đầu ăn dặm khi tròn 6 tháng (180 ngày) · Nhật: có thể bắt đầu từ 5–6 tháng",
-        "en": "WHO: start solids at 6 months (180 days) · Japan: may start at 5–6 months"
+        "vi": "Sắp đến lúc ăn dặm: WHO khuyên bắt đầu khi bé tròn 6 tháng.",
+        "en": "Solids are coming: WHO advises starting at 6 months."
       },
       "claims": [
         "SOL-003",
         "SOL-001"
+      ],
+      "plan": [
+        {
+          "k": "milk",
+          "for": "formula",
+          "text": {
+            "vi": "Bé cần khoảng 150–200 ml sữa cho mỗi kg cân nặng, tính cho cả ngày (theo NHS Anh). Gần 6 tháng, bé thường bú 180–240 ml mỗi cữ, 4–5 cữ một ngày, và tổng thường không quá khoảng 960 ml (AAP, Mỹ).",
+            "en": "Babies need roughly 150–200 ml of formula per kg of body weight over the whole day (NHS, UK). Close to 6 months, babies usually take 180–240 ml per feed, 4–5 times a day, and usually no more than about 960 ml in total (AAP, US)."
+          },
+          "claims": [
+            "MLK-007",
+            "MLK-011",
+            "MLK-009"
+          ],
+          "calc": "perKg"
+        },
+        {
+          "k": "milk",
+          "for": "breast",
+          "text": {
+            "vi": "Cứ cho bé bú mỗi khi bé có dấu hiệu đói, không cần đếm cữ hay canh giờ. Một cữ bú no không có nghĩa là bé sẽ ngủ lâu hơn đâu.",
+            "en": "Feed whenever your baby shows hunger signs; there's no need to count feeds or watch the clock. A big feed doesn't mean they'll go longer before the next one."
+          },
+          "claims": [
+            "MLK-013"
+          ]
+        },
+        {
+          "k": "solids",
+          "for": "all",
+          "text": {
+            "vi": "WHO, NHS (Anh) và Bộ Y tế VN đều khuyên bắt đầu ăn dặm khi bé tròn 6 tháng (180 ngày). Nhật Bản thì cho phép bắt đầu từ 5–6 tháng nếu bé đã có dấu hiệu sẵn sàng.",
+            "en": "WHO, the NHS (UK) and Vietnam all advise starting solids at 6 months (180 days). Japan allows 5–6 months if the baby shows readiness signs."
+          },
+          "claims": [
+            "SOL-003",
+            "SOL-009",
+            "SOL-004",
+            "SOL-001"
+          ]
+        },
+        {
+          "k": "ready",
+          "for": "all",
+          "text": {
+            "vi": "Dấu hiệu sẵn sàng: bé giữ được đầu vững, ngồi được khi có người đỡ, hay với lấy đồ ăn và không còn đẩy thìa ra bằng lưỡi.",
+            "en": "Readiness signs: a steady head, sitting with support, reaching for food, and no longer pushing the spoon out with the tongue."
+          },
+          "claims": [
+            "SOL-006",
+            "SOL-002"
+          ]
+        },
+        {
+          "k": "amount",
+          "for": "all",
+          "text": {
+            "vi": "Nếu gia đình bắt đầu sớm theo cách của Nhật: mỗi ngày một bữa, mỗi lần một thìa nhỏ, thức ăn nghiền thật mịn và không nêm gì cả.",
+            "en": "If you start early the Japanese way: one meal a day, one small spoon at a time, food mashed very smooth, and no seasoning at all."
+          },
+          "claims": [
+            "SOL-010",
+            "TEX-001",
+            "SEA-001"
+          ]
+        }
       ]
     },
     {
@@ -130,14 +460,138 @@
         "en": "6 months: first foods"
       },
       "headline": {
-        "vi": "Sữa vẫn là chính · 1 bữa/ngày, từng thìa nhỏ · nghiền mịn → lợn cợn",
-        "en": "Milk is still the main food · 1 meal a day, a spoon at a time · smooth → lumpy"
+        "vi": "Bé bắt đầu ăn dặm! Mỗi ngày một bữa nhỏ, sữa vẫn là chính.",
+        "en": "Your baby starts solids! One small meal a day, milk is still the main food."
       },
       "claims": [
         "MLK-016",
         "SOL-010",
         "SOL-014",
         "TEX-009"
+      ],
+      "plan": [
+        {
+          "k": "milk",
+          "for": "all",
+          "text": {
+            "vi": "Sữa vẫn là nguồn dinh dưỡng chính. Cứ cho bú theo nhu cầu như trước, và cho bú sau bữa ăn dặm (NHS, Anh).",
+            "en": "Milk is still the main source of nutrition. Keep feeding on demand as before, and offer milk after the solid meal (NHS, UK)."
+          },
+          "claims": [
+            "MLK-016"
+          ]
+        },
+        {
+          "k": "milk",
+          "for": "formula",
+          "text": {
+            "vi": "Bé thường bú 180–240 ml mỗi cữ, 4–5 cữ một ngày (AAP, Mỹ). Bộ Y tế VN đưa con số tham khảo khoảng 760–800 ml sữa cả ngày.",
+            "en": "Usually 180–240 ml per feed, 4–5 times a day (AAP, US). Vietnam gives a guide of about 760–800 ml of milk over the whole day."
+          },
+          "claims": [
+            "MLK-011",
+            "MLK-039"
+          ]
+        },
+        {
+          "k": "milk",
+          "for": "breast",
+          "text": {
+            "vi": "Vẫn cho bú theo nhu cầu, ít nhất 4–5 lần một ngày. Bộ Y tế VN tham khảo khoảng 760–800 ml sữa cả ngày.",
+            "en": "Keep breastfeeding on demand, at least 4–5 times a day. Vietnam gives a guide of about 760–800 ml of milk over the whole day."
+          },
+          "claims": [
+            "MLK-025",
+            "MLK-039"
+          ]
+        },
+        {
+          "k": "meals",
+          "for": "all",
+          "text": {
+            "vi": "Một bữa ăn dặm mỗi ngày là đủ.",
+            "en": "One solid meal a day is enough."
+          },
+          "claims": [
+            "SOL-010",
+            "SOL-014"
+          ]
+        },
+        {
+          "k": "amount",
+          "for": "all",
+          "text": {
+            "vi": "Bắt đầu chỉ với 1–2 thìa canh (theo CDC, Mỹ) hoặc 2–3 thìa con (theo Bộ Y tế), rồi tăng dần đến khoảng 100 ml mỗi bữa. Tháng đầu là để bé làm quen và tập nuốt, bé ăn ít cũng đừng lo.",
+            "en": "Start with just 1–2 tablespoons (CDC, US) or 2–3 teaspoons (Vietnam), building up to about 100 ml per meal. The first month is about getting used to it and learning to swallow, so don't worry if your baby eats very little."
+          },
+          "claims": [
+            "SOL-025",
+            "SOL-018",
+            "SOL-031"
+          ]
+        },
+        {
+          "k": "portion",
+          "for": "all",
+          "text": {
+            "vi": "Một bữa khoảng 100 ml gồm: 10 g bột hoặc gạo, 5 g rau củ, 7–10 g thịt hoặc cá (hoặc một lòng đỏ trứng) và 2–3 ml dầu ăn (Bộ Y tế VN).",
+            "en": "A meal of about 100 ml is roughly: 10 g of rice or flour, 5 g of vegetables, 7–10 g of meat or fish (or one egg yolk) and 2–3 ml of oil (Vietnam)."
+          },
+          "claims": [
+            "SOL-030"
+          ]
+        },
+        {
+          "k": "texture",
+          "for": "all",
+          "text": {
+            "vi": "Lúc đầu cho ăn mịn. Khi bé nuốt tốt thì chuyển dần sang nghiền, lợn cợn và đồ ăn mềm bé cầm được. Ăn mịn quá lâu có thể khiến bé chậm biết nhai (Bộ Y tế VN).",
+            "en": "Start smooth. Once your baby swallows well, move on to mashed and lumpy food and soft pieces they can hold. Staying on purées too long can hold back chewing (Vietnam)."
+          },
+          "claims": [
+            "TEX-009",
+            "TEX-008",
+            "TEX-011"
+          ]
+        },
+        {
+          "k": "foods",
+          "for": "all",
+          "text": {
+            "vi": "Bắt đầu với cháo hoặc bột, sau đó thêm rau củ, rồi đến đạm như lòng đỏ trứng, đậu phụ, thịt gà, cá. WHO khuyên nên có thịt, cá hoặc trứng mỗi ngày. Món dễ gây dị ứng thì thử từng món một, lượng rất nhỏ.",
+            "en": "Start with porridge, then add vegetables, then protein such as egg yolk, tofu, chicken or fish. WHO advises meat, fish or egg every day. Try allergenic foods one at a time, in very small amounts."
+          },
+          "claims": [
+            "FOD-007",
+            "FOD-004",
+            "FOD-001",
+            "ALG-008"
+          ]
+        },
+        {
+          "k": "seasoning",
+          "for": "all",
+          "text": {
+            "vi": "Không thêm muối, đường, nước mắm hay hạt nêm. Muối không tốt cho thận của bé, còn đường gây sâu răng.",
+            "en": "No salt, sugar, fish sauce or stock cubes. Salt is bad for a baby's kidneys and sugar causes tooth decay."
+          },
+          "claims": [
+            "SEA-007",
+            "SEA-001"
+          ]
+        },
+        {
+          "k": "water",
+          "for": "all",
+          "text": {
+            "vi": "Cho bé nhấp vài ngụm nước bằng cốc trong bữa ăn (NHS). Bộ Y tế VN tham khảo khoảng 50–100 ml nước đun sôi để nguội mỗi ngày.",
+            "en": "Give a few sips of water from a cup with meals (NHS). Vietnam suggests about 50–100 ml of cooled boiled water a day."
+          },
+          "claims": [
+            "WAT-004",
+            "WAT-001"
+          ]
+        }
       ]
     },
     {
@@ -149,8 +603,8 @@
         "en": "7–8 months"
       },
       "headline": {
-        "vi": "2 bữa/ngày · mềm nghiền được bằng lưỡi · sữa công thức ~600 ml/NGÀY (tham khảo)",
-        "en": "2 meals a day · soft enough to mash with the tongue · formula ~600 ml per DAY (guide)"
+        "vi": "Hai bữa mỗi ngày, thức ăn mềm như đậu phụ non. Sữa giảm dần.",
+        "en": "Two meals a day, food as soft as silken tofu. Milk slowly goes down."
       },
       "claims": [
         "SOL-011",
@@ -160,15 +614,145 @@
       ],
       "breast": {
         "headline": {
-          "vi": "2 bữa/ngày · mềm nghiền được bằng lưỡi · bé bú mẹ tự điều chỉnh cữ bú theo lượng ăn",
-          "en": "2 meals a day · soft enough to mash with the tongue · breastfed babies adjust their feeds to how much they eat"
+          "vi": "Hai bữa mỗi ngày, thức ăn mềm như đậu phụ non. Bé tự điều chỉnh cữ bú.",
+          "en": "Two meals a day, food as soft as silken tofu. Your baby adjusts their feeds."
         },
         "claims": [
           "SOL-011",
           "TEX-002",
           "MLK-017"
         ]
-      }
+      },
+      "plan": [
+        {
+          "k": "milk",
+          "for": "formula",
+          "text": {
+            "vi": "NHS (Anh) ước khoảng 600 ml sữa mỗi ngày, chỉ để tham khảo. Bộ Y tế VN đưa con số 650–700 ml. Nhật gợi ý cho bú sau mỗi bữa ăn dặm và thêm khoảng 3 cữ sữa công thức trong ngày.",
+            "en": "The NHS (UK) says around 600 ml a day, as a rough guide. Vietnam gives 650–700 ml. Japan suggests milk after each meal plus about 3 more formula feeds a day."
+          },
+          "claims": [
+            "MLK-017",
+            "MLK-039",
+            "MLK-021"
+          ]
+        },
+        {
+          "k": "milk",
+          "for": "breast",
+          "text": {
+            "vi": "Bé bú mẹ sẽ tự bú ít đi khi ăn được nhiều hơn. Bộ Y tế VN khuyên vẫn cho bú ít nhất 4–5 lần một ngày, và Nhật gợi ý cho bú sau mỗi bữa ăn.",
+            "en": "Breastfed babies naturally feed less as they eat more. Vietnam advises still breastfeeding at least 4–5 times a day, and Japan suggests a feed after each meal."
+          },
+          "claims": [
+            "MLK-017",
+            "MLK-025",
+            "MLK-021"
+          ]
+        },
+        {
+          "k": "meals",
+          "for": "all",
+          "text": {
+            "vi": "Hai bữa mỗi ngày, cách nhau khoảng 3–4 tiếng. Đến khoảng 9 tháng thì tăng dần lên ba bữa.",
+            "en": "Two meals a day, about 3–4 hours apart, building up to three by around 9 months."
+          },
+          "claims": [
+            "SOL-011",
+            "SOL-014",
+            "SOL-027",
+            "SOL-017"
+          ]
+        },
+        {
+          "k": "portion",
+          "for": "all",
+          "text": {
+            "vi": "Theo Bộ Y tế VN, mỗi bữa khoảng nửa bát con (100–120 ml): 10–15 g gạo, 10 g rau, 10–15 g thịt hoặc cá (hoặc một lòng đỏ trứng) và 2–3 ml dầu.",
+            "en": "Vietnam suggests about half a small bowl per meal (100–120 ml): 10–15 g of rice, 10 g of vegetables, 10–15 g of meat or fish (or one egg yolk) and 2–3 ml of oil."
+          },
+          "claims": [
+            "SOL-030",
+            "SOL-018"
+          ]
+        },
+        {
+          "k": "portion",
+          "for": "all",
+          "text": {
+            "vi": "Nhật gợi ý mỗi bữa: 50–80 g cháo, 20–30 g rau hoặc trái cây, cộng một món đạm, ví dụ 10–15 g cá hoặc thịt, hoặc 30–40 g đậu phụ. Đây chỉ là con số tham khảo, bé ăn theo sức.",
+            "en": "Japan suggests per meal: 50–80 g of porridge, 20–30 g of vegetables or fruit, plus one protein, e.g. 10–15 g of fish or meat, or 30–40 g of tofu. These are only guides; follow your baby's appetite."
+          },
+          "claims": [
+            "SOL-021",
+            "SOL-024"
+          ]
+        },
+        {
+          "k": "texture",
+          "for": "all",
+          "text": {
+            "vi": "Thức ăn mềm đến mức bé dùng lưỡi ép nát được, như đậu phụ non. Cháo nên đặc: nghiêng thìa mà cháo không chảy là được.",
+            "en": "Food soft enough to squash with the tongue, like silken tofu. Porridge should be thick: it stays on the spoon when you tilt it."
+          },
+          "claims": [
+            "TEX-002",
+            "TEX-011",
+            "TEX-007"
+          ]
+        },
+        {
+          "k": "foods",
+          "for": "all",
+          "text": {
+            "vi": "Mỗi bữa nên có tinh bột, rau hoặc trái cây và một món đạm. Cá thì bắt đầu từ cá thịt trắng. Về trứng, Nhật cho tăng dần đến cả quả, còn Bộ Y tế VN khuyên chỉ dùng lòng đỏ trước 12 tháng.",
+            "en": "Each meal should have a starch, a vegetable or fruit, and a protein. Start fish with white fish. For eggs, Japan builds up to the whole egg, while Vietnam advises yolk only before 12 months."
+          },
+          "claims": [
+            "FOD-003",
+            "FOD-006",
+            "FOD-002",
+            "FOD-009"
+          ]
+        },
+        {
+          "k": "method",
+          "for": "all",
+          "text": {
+            "vi": "Cho bé tập cầm những miếng ăn mềm. Bạn có thể đút thìa, để bé tự ăn, hoặc kết hợp cả hai, cách nào cũng được.",
+            "en": "Let your baby practise holding soft pieces of food. Spoon-feeding, baby-led weaning or a mix of both are all fine."
+          },
+          "claims": [
+            "MTH-004",
+            "MTH-003"
+          ]
+        },
+        {
+          "k": "seasoning",
+          "for": "all",
+          "text": {
+            "vi": "NHS (Anh) khuyên vẫn chưa thêm muối hay đường. Nhật và Việt Nam cho phép nêm dần, nhưng thật nhạt, để bé quen vị tự nhiên của thức ăn.",
+            "en": "The NHS (UK) says still no added salt or sugar. Japan and Vietnam allow a little seasoning, but very light, so your baby learns the natural taste of food."
+          },
+          "claims": [
+            "SEA-007",
+            "SEA-002",
+            "SEA-003"
+          ]
+        },
+        {
+          "k": "water",
+          "for": "all",
+          "text": {
+            "vi": "Khoảng 50–100 ml nước đun sôi để nguội mỗi ngày, cho uống từng ít sau bữa ăn.",
+            "en": "About 50–100 ml of cooled boiled water a day, in small sips after meals."
+          },
+          "claims": [
+            "WAT-001",
+            "WAT-004"
+          ]
+        }
+      ]
     },
     {
       "id": "m9",
@@ -179,14 +763,128 @@
         "en": "9 months"
       },
       "headline": {
-        "vi": "3 bữa/ngày · nghiền được bằng lợi · bắt đầu tự bốc ăn",
-        "en": "3 meals a day · soft enough to mash with the gums · hand-feeding begins"
+        "vi": "Ba bữa mỗi ngày, thức ăn mềm như chuối chín. Bé bắt đầu tự bốc ăn.",
+        "en": "Three meals a day, food as soft as ripe banana. Your baby starts feeding themselves."
       },
       "claims": [
         "SOL-012",
         "SOL-015",
         "TEX-003",
         "MTH-001"
+      ],
+      "plan": [
+        {
+          "k": "milk",
+          "for": "formula",
+          "text": {
+            "vi": "NHS (Anh) vẫn ước khoảng 600 ml sữa mỗi ngày đến 9 tháng. Bộ Y tế VN đưa con số 600–650 ml. Nhật gợi ý cho bú sau mỗi bữa và thêm khoảng 2 cữ sữa công thức.",
+            "en": "The NHS (UK) still says around 600 ml a day up to 9 months. Vietnam gives 600–650 ml. Japan suggests milk after each meal plus about 2 more formula feeds."
+          },
+          "claims": [
+            "MLK-017",
+            "MLK-039",
+            "MLK-022"
+          ]
+        },
+        {
+          "k": "milk",
+          "for": "breast",
+          "text": {
+            "vi": "Vẫn cho bú ít nhất 3–4 lần một ngày, nhiều hơn nếu bé muốn (Bộ Y tế VN). Bé ăn càng nhiều thì càng tự bú ít đi.",
+            "en": "Keep breastfeeding at least 3–4 times a day, more if your baby wants (Vietnam). The more they eat, the less they'll feed."
+          },
+          "claims": [
+            "MLK-026",
+            "MLK-022",
+            "MLK-017"
+          ]
+        },
+        {
+          "k": "meals",
+          "for": "all",
+          "text": {
+            "vi": "Ba bữa mỗi ngày, tăng lượng theo sức ăn của bé. NHS (Anh) cho rằng dưới 12 tháng chưa cần bữa phụ, bé đói thì cho bú thêm. Bộ Y tế VN cho thêm một bữa phụ nếu cần.",
+            "en": "Three meals a day, more as appetite grows. The NHS (UK) says babies under 12 months don't need snacks, offer extra milk instead. Vietnam allows one snack if needed."
+          },
+          "claims": [
+            "SOL-012",
+            "SOL-015",
+            "MLK-019"
+          ]
+        },
+        {
+          "k": "portion",
+          "for": "all",
+          "text": {
+            "vi": "Theo Bộ Y tế VN, mỗi bữa khoảng nửa đến ba phần tư bát con (150–170 ml): 15–20 g gạo, 10–15 g rau, 15–20 g thịt hoặc cá (hoặc một lòng đỏ, hoặc 30 g đậu phụ) và 2–4 ml dầu.",
+            "en": "Vietnam suggests half to three-quarters of a small bowl per meal (150–170 ml): 15–20 g of rice, 10–15 g of vegetables, 15–20 g of meat or fish (or one egg yolk, or 30 g of tofu) and 2–4 ml of oil."
+          },
+          "claims": [
+            "SOL-030",
+            "SOL-019"
+          ]
+        },
+        {
+          "k": "portion",
+          "for": "all",
+          "text": {
+            "vi": "Nhật gợi ý mỗi bữa: 90 g cháo hoặc 80 g cơm nát, 30–40 g rau hoặc trái cây, cộng một món đạm như 15 g cá hoặc thịt, 45 g đậu phụ, hoặc nửa quả trứng. Chỉ là tham khảo.",
+            "en": "Japan suggests per meal: 90 g of porridge or 80 g of soft rice, 30–40 g of vegetables or fruit, plus one protein such as 15 g of fish or meat, 45 g of tofu or half an egg. Only a guide."
+          },
+          "claims": [
+            "SOL-022",
+            "SOL-024"
+          ]
+        },
+        {
+          "k": "texture",
+          "for": "all",
+          "text": {
+            "vi": "Thức ăn mềm đến mức bé dùng lợi nghiền được, như chuối chín. Có thể cho cháo hạt, rau và thịt băm nhỏ.",
+            "en": "Food soft enough to mash with the gums, like ripe banana. Whole-grain porridge and finely chopped vegetables and meat are fine."
+          },
+          "claims": [
+            "TEX-003",
+            "TEX-011"
+          ]
+        },
+        {
+          "k": "method",
+          "for": "all",
+          "text": {
+            "vi": "Hãy để bé tự bốc ăn: bé sẽ thích ăn hơn và học cách tự lập. Đây cũng là lúc cho bé tập cầm thìa.",
+            "en": "Let your baby pick up food with their hands: it builds interest in food and independence. It's also a good time to practise with a spoon."
+          },
+          "claims": [
+            "MTH-001",
+            "MTH-005",
+            "MTH-002"
+          ]
+        },
+        {
+          "k": "seasoning",
+          "for": "all",
+          "text": {
+            "vi": "NHS (Anh) khuyên vẫn chưa thêm muối hay đường. Nhật và Việt Nam cho phép nêm dần, nhưng thật nhạt, để bé quen vị tự nhiên của thức ăn.",
+            "en": "The NHS (UK) says still no added salt or sugar. Japan and Vietnam allow a little seasoning, but very light, so your baby learns the natural taste of food."
+          },
+          "claims": [
+            "SEA-007",
+            "SEA-002",
+            "SEA-003"
+          ]
+        },
+        {
+          "k": "water",
+          "for": "all",
+          "text": {
+            "vi": "Khoảng 120–180 ml nước mỗi ngày.",
+            "en": "About 120–180 ml of water a day."
+          },
+          "claims": [
+            "WAT-002"
+          ]
+        }
       ]
     },
     {
@@ -198,8 +896,8 @@
         "en": "10–11 months"
       },
       "headline": {
-        "vi": "Khoảng 3 cữ sữa/ngày · sữa công thức ~400 ml/NGÀY (tham khảo) · thức ăn thái nhỏ",
-        "en": "About 3 milk feeds a day · formula ~400 ml per DAY (guide) · chopped foods"
+        "vi": "Ba bữa mỗi ngày, đồ ăn thái nhỏ. Còn khoảng ba cữ sữa.",
+        "en": "Three meals a day, chopped food. About three milk feeds left."
       },
       "claims": [
         "MLK-018",
@@ -207,14 +905,128 @@
       ],
       "breast": {
         "headline": {
-          "vi": "Có thể còn khoảng 3 cữ sữa/ngày · thức ăn thái nhỏ, bốc tay",
-          "en": "May be down to about 3 milk feeds a day · chopped and finger foods"
+          "vi": "Ba bữa mỗi ngày, đồ ăn thái nhỏ. Vẫn bú mẹ vài lần trong ngày.",
+          "en": "Three meals a day, chopped food. Still breastfeeding a few times a day."
         },
         "claims": [
           "MLK-018",
           "TEX-010"
         ]
-      }
+      },
+      "plan": [
+        {
+          "k": "milk",
+          "for": "formula",
+          "text": {
+            "vi": "Lúc này nhiều bé chỉ còn khoảng 3 cữ sữa, và NHS (Anh) ước khoảng 400 ml mỗi ngày. Bộ Y tế VN đưa con số cao hơn, 600–650 ml. Hai con số khác nhau khá nhiều, nên hãy theo sức ăn và cân nặng của bé.",
+            "en": "Many babies are down to about 3 milk feeds now, and the NHS (UK) says around 400 ml a day. Vietnam gives a higher figure, 600–650 ml. The two differ quite a bit, so go by your baby's appetite and growth."
+          },
+          "claims": [
+            "MLK-018",
+            "MLK-039",
+            "MLK-022"
+          ]
+        },
+        {
+          "k": "milk",
+          "for": "breast",
+          "text": {
+            "vi": "Vẫn cho bú ít nhất 3–4 lần một ngày, nhiều hơn nếu bé muốn (Bộ Y tế VN). Bé ăn càng nhiều thì càng tự bú ít đi.",
+            "en": "Keep breastfeeding at least 3–4 times a day, more if your baby wants (Vietnam). The more they eat, the less they'll feed."
+          },
+          "claims": [
+            "MLK-026",
+            "MLK-022",
+            "MLK-017"
+          ]
+        },
+        {
+          "k": "meals",
+          "for": "all",
+          "text": {
+            "vi": "Ba bữa mỗi ngày, tăng lượng theo sức ăn của bé. NHS (Anh) cho rằng dưới 12 tháng chưa cần bữa phụ, bé đói thì cho bú thêm. Bộ Y tế VN cho thêm một bữa phụ nếu cần.",
+            "en": "Three meals a day, more as appetite grows. The NHS (UK) says babies under 12 months don't need snacks, offer extra milk instead. Vietnam allows one snack if needed."
+          },
+          "claims": [
+            "SOL-012",
+            "SOL-015",
+            "MLK-019"
+          ]
+        },
+        {
+          "k": "portion",
+          "for": "all",
+          "text": {
+            "vi": "Theo Bộ Y tế VN, mỗi bữa khoảng nửa đến ba phần tư bát con (150–170 ml): 15–20 g gạo, 10–15 g rau, 15–20 g thịt hoặc cá (hoặc một lòng đỏ, hoặc 30 g đậu phụ) và 2–4 ml dầu.",
+            "en": "Vietnam suggests half to three-quarters of a small bowl per meal (150–170 ml): 15–20 g of rice, 10–15 g of vegetables, 15–20 g of meat or fish (or one egg yolk, or 30 g of tofu) and 2–4 ml of oil."
+          },
+          "claims": [
+            "SOL-030",
+            "SOL-019"
+          ]
+        },
+        {
+          "k": "portion",
+          "for": "all",
+          "text": {
+            "vi": "Nhật gợi ý mỗi bữa: 90 g cháo hoặc 80 g cơm nát, 30–40 g rau hoặc trái cây, cộng một món đạm như 15 g cá hoặc thịt, 45 g đậu phụ, hoặc nửa quả trứng. Chỉ là tham khảo.",
+            "en": "Japan suggests per meal: 90 g of porridge or 80 g of soft rice, 30–40 g of vegetables or fruit, plus one protein such as 15 g of fish or meat, 45 g of tofu or half an egg. Only a guide."
+          },
+          "claims": [
+            "SOL-022",
+            "SOL-024"
+          ]
+        },
+        {
+          "k": "texture",
+          "for": "all",
+          "text": {
+            "vi": "Bé đã ăn được đồ nghiền, lợn cợn, thái nhỏ và đồ ăn cầm tay.",
+            "en": "Your baby can now manage mashed, lumpy and chopped food, and finger foods."
+          },
+          "claims": [
+            "TEX-010",
+            "TEX-003",
+            "TEX-011"
+          ]
+        },
+        {
+          "k": "method",
+          "for": "all",
+          "text": {
+            "vi": "Bé tự bốc ăn và tập dùng thìa.",
+            "en": "Your baby feeds themselves and practises with a spoon."
+          },
+          "claims": [
+            "MTH-001",
+            "MTH-005"
+          ]
+        },
+        {
+          "k": "seasoning",
+          "for": "all",
+          "text": {
+            "vi": "NHS (Anh) khuyên vẫn chưa thêm muối hay đường. Nhật và Việt Nam cho phép nêm dần, nhưng thật nhạt, để bé quen vị tự nhiên của thức ăn.",
+            "en": "The NHS (UK) says still no added salt or sugar. Japan and Vietnam allow a little seasoning, but very light, so your baby learns the natural taste of food."
+          },
+          "claims": [
+            "SEA-007",
+            "SEA-002",
+            "SEA-003"
+          ]
+        },
+        {
+          "k": "water",
+          "for": "all",
+          "text": {
+            "vi": "Khoảng 120–180 ml nước mỗi ngày.",
+            "en": "About 120–180 ml of water a day."
+          },
+          "claims": [
+            "WAT-002"
+          ]
+        }
+      ]
     },
     {
       "id": "m12-15",
@@ -225,8 +1037,8 @@
         "en": "12–15 months"
       },
       "headline": {
-        "vi": "3 bữa chính + bữa phụ · không cần sữa công thức · sữa bò làm đồ uống",
-        "en": "3 meals + snacks · formula no longer needed · cow's milk as a drink"
+        "vi": "Bé ăn cùng gia đình: ba bữa chính và hai bữa phụ.",
+        "en": "Family meals: three meals and two snacks a day."
       },
       "claims": [
         "SOL-028",
@@ -235,15 +1047,116 @@
       ],
       "breast": {
         "headline": {
-          "vi": "3 bữa chính + bữa phụ · tiếp tục bú mẹ · sữa bò làm đồ uống",
-          "en": "3 meals + snacks · keep breastfeeding · cow's milk as a drink"
+          "vi": "Bé ăn cùng gia đình, và vẫn có thể tiếp tục bú mẹ.",
+          "en": "Family meals, and breastfeeding can carry on."
         },
         "claims": [
           "SOL-028",
           "MLK-035",
           "SOL-013"
         ]
-      }
+      },
+      "plan": [
+        {
+          "k": "milk",
+          "for": "formula",
+          "text": {
+            "vi": "Từ 12 tháng bé không cần sữa công thức nữa, kể cả các loại sữa \"tăng trưởng\" (NHS). Có thể chuyển dần sang sữa bò tươi nguyên kem, thay từng cữ một (AAP, Mỹ). Bộ Y tế VN tham khảo tổng khoảng 550–600 ml sữa mỗi ngày.",
+            "en": "From 12 months formula isn't needed, including \"growing-up\" milks (NHS). Switch gradually to whole cow's milk, one feed at a time (AAP, US). Vietnam suggests about 550–600 ml of milk a day in total."
+          },
+          "claims": [
+            "MLK-030",
+            "MLK-031",
+            "MLK-039"
+          ]
+        },
+        {
+          "k": "milk",
+          "for": "breast",
+          "text": {
+            "vi": "WHO khuyên tiếp tục cho bú mẹ đến 2 tuổi hoặc lâu hơn. Bộ Y tế VN tham khảo tổng khoảng 550–600 ml sữa mỗi ngày.",
+            "en": "WHO advises breastfeeding up to 2 years or beyond. Vietnam suggests about 550–600 ml of milk a day in total."
+          },
+          "claims": [
+            "MLK-035",
+            "MLK-039"
+          ]
+        },
+        {
+          "k": "meals",
+          "for": "all",
+          "text": {
+            "vi": "Ba bữa chính và hai bữa phụ mỗi ngày.",
+            "en": "Three meals and two snacks a day."
+          },
+          "claims": [
+            "SOL-028",
+            "SOL-016",
+            "SOL-013"
+          ]
+        },
+        {
+          "k": "portion",
+          "for": "all",
+          "text": {
+            "vi": "Theo Bộ Y tế VN, mỗi bữa khoảng ba phần tư đến một bát con (170–200 ml): 20–25 g gạo, 20–25 g rau, 20–25 g thịt hoặc cá (hoặc một quả trứng, hoặc 50–55 g đậu phụ) và 3–5 ml dầu.",
+            "en": "Vietnam suggests three-quarters to a full small bowl per meal (170–200 ml): 20–25 g of rice, 20–25 g of vegetables, 20–25 g of meat or fish (or one whole egg, or 50–55 g of tofu) and 3–5 ml of oil."
+          },
+          "claims": [
+            "SOL-030",
+            "SOL-020"
+          ]
+        },
+        {
+          "k": "portion",
+          "for": "all",
+          "text": {
+            "vi": "Nhật gợi ý mỗi bữa: 80–90 g cơm nát hoặc cơm, 40–50 g rau hoặc trái cây, cộng một món đạm như 15–20 g cá hoặc thịt, 50–55 g đậu phụ, hoặc nửa đến hai phần ba quả trứng.",
+            "en": "Japan suggests per meal: 80–90 g of soft rice or rice, 40–50 g of vegetables or fruit, plus one protein such as 15–20 g of fish or meat, 50–55 g of tofu, or half to two-thirds of an egg."
+          },
+          "claims": [
+            "SOL-023",
+            "SOL-024"
+          ]
+        },
+        {
+          "k": "texture",
+          "for": "all",
+          "text": {
+            "vi": "Thức ăn đủ chắc để bé nhai bằng lợi, như viên thịt mềm: cơm nát, mì mềm. Vẫn tránh đồ cứng, tròn, trơn dễ gây hóc.",
+            "en": "Food firm enough to chew with the gums, like a soft meatball: soft rice, soft noodles. Still avoid hard, round or slippery foods that can cause choking."
+          },
+          "claims": [
+            "TEX-004",
+            "TEX-011",
+            "SAF-003"
+          ]
+        },
+        {
+          "k": "seasoning",
+          "for": "all",
+          "text": {
+            "vi": "Bé ăn cùng gia đình được rồi, nhưng nêm nhạt hơn khẩu vị người lớn. NHS (Anh) khuyên vẫn không thêm muối hay đường.",
+            "en": "Your toddler can eat family food now, but season it more lightly than for adults. The NHS (UK) still says no added salt or sugar."
+          },
+          "claims": [
+            "SEA-007",
+            "SEA-006"
+          ]
+        },
+        {
+          "k": "water",
+          "for": "all",
+          "text": {
+            "vi": "Khoảng 250–350 ml nước mỗi ngày. Không cho uống nước ngọt, nước có ga hay nước ép trái cây.",
+            "en": "About 250–350 ml of water a day. No sweet drinks, fizzy drinks or fruit juice."
+          },
+          "claims": [
+            "WAT-003",
+            "WAT-005"
+          ]
+        }
+      ]
     },
     {
       "id": "m15-18",
@@ -254,13 +1167,125 @@
         "en": "15–18 months"
       },
       "headline": {
-        "vi": "Ăn cùng gia đình, cắt nhỏ, nêm nhạt · tiếp tục bú mẹ đến 2 tuổi hoặc lâu hơn",
-        "en": "Family food, cut small, lightly seasoned · breastfeeding can continue to 2 years or beyond"
+        "vi": "Bé ăn như cả nhà, chỉ cần cắt nhỏ và nêm nhạt.",
+        "en": "Your toddler eats what the family eats, cut small and lightly seasoned."
       },
       "claims": [
         "SOL-028",
         "MLK-035",
         "OTH-001"
+      ],
+      "plan": [
+        {
+          "k": "milk",
+          "for": "formula",
+          "text": {
+            "vi": "Từ 12 tháng bé không cần sữa công thức nữa, kể cả các loại sữa \"tăng trưởng\" (NHS). Có thể chuyển dần sang sữa bò tươi nguyên kem, thay từng cữ một (AAP, Mỹ). Bộ Y tế VN tham khảo tổng khoảng 550–600 ml sữa mỗi ngày.",
+            "en": "From 12 months formula isn't needed, including \"growing-up\" milks (NHS). Switch gradually to whole cow's milk, one feed at a time (AAP, US). Vietnam suggests about 550–600 ml of milk a day in total."
+          },
+          "claims": [
+            "MLK-030",
+            "MLK-031",
+            "MLK-039"
+          ]
+        },
+        {
+          "k": "milk",
+          "for": "breast",
+          "text": {
+            "vi": "WHO khuyên tiếp tục cho bú mẹ đến 2 tuổi hoặc lâu hơn. Bộ Y tế VN tham khảo tổng khoảng 550–600 ml sữa mỗi ngày.",
+            "en": "WHO advises breastfeeding up to 2 years or beyond. Vietnam suggests about 550–600 ml of milk a day in total."
+          },
+          "claims": [
+            "MLK-035",
+            "MLK-039"
+          ]
+        },
+        {
+          "k": "meals",
+          "for": "all",
+          "text": {
+            "vi": "Ba bữa chính và hai bữa phụ mỗi ngày.",
+            "en": "Three meals and two snacks a day."
+          },
+          "claims": [
+            "SOL-028",
+            "SOL-016",
+            "SOL-013"
+          ]
+        },
+        {
+          "k": "portion",
+          "for": "all",
+          "text": {
+            "vi": "Theo Bộ Y tế VN, mỗi bữa khoảng ba phần tư đến một bát con (170–200 ml): 20–25 g gạo, 20–25 g rau, 20–25 g thịt hoặc cá (hoặc một quả trứng, hoặc 50–55 g đậu phụ) và 3–5 ml dầu.",
+            "en": "Vietnam suggests three-quarters to a full small bowl per meal (170–200 ml): 20–25 g of rice, 20–25 g of vegetables, 20–25 g of meat or fish (or one whole egg, or 50–55 g of tofu) and 3–5 ml of oil."
+          },
+          "claims": [
+            "SOL-030",
+            "SOL-020"
+          ]
+        },
+        {
+          "k": "portion",
+          "for": "all",
+          "text": {
+            "vi": "Nhật gợi ý mỗi bữa: 80–90 g cơm nát hoặc cơm, 40–50 g rau hoặc trái cây, cộng một món đạm như 15–20 g cá hoặc thịt, 50–55 g đậu phụ, hoặc nửa đến hai phần ba quả trứng.",
+            "en": "Japan suggests per meal: 80–90 g of soft rice or rice, 40–50 g of vegetables or fruit, plus one protein such as 15–20 g of fish or meat, 50–55 g of tofu, or half to two-thirds of an egg."
+          },
+          "claims": [
+            "SOL-023",
+            "SOL-024"
+          ]
+        },
+        {
+          "k": "texture",
+          "for": "all",
+          "text": {
+            "vi": "Thức ăn đủ chắc để bé nhai bằng lợi, như viên thịt mềm: cơm nát, mì mềm. Vẫn tránh đồ cứng, tròn, trơn dễ gây hóc.",
+            "en": "Food firm enough to chew with the gums, like a soft meatball: soft rice, soft noodles. Still avoid hard, round or slippery foods that can cause choking."
+          },
+          "claims": [
+            "TEX-004",
+            "TEX-011",
+            "SAF-003"
+          ]
+        },
+        {
+          "k": "seasoning",
+          "for": "all",
+          "text": {
+            "vi": "Bé ăn cùng gia đình được rồi, nhưng nêm nhạt hơn khẩu vị người lớn. NHS (Anh) khuyên vẫn không thêm muối hay đường.",
+            "en": "Your toddler can eat family food now, but season it more lightly than for adults. The NHS (UK) still says no added salt or sugar."
+          },
+          "claims": [
+            "SEA-007",
+            "SEA-006"
+          ]
+        },
+        {
+          "k": "water",
+          "for": "all",
+          "text": {
+            "vi": "Khoảng 250–350 ml nước mỗi ngày. Không cho uống nước ngọt, nước có ga hay nước ép trái cây.",
+            "en": "About 250–350 ml of water a day. No sweet drinks, fizzy drinks or fruit juice."
+          },
+          "claims": [
+            "WAT-003",
+            "WAT-005"
+          ]
+        },
+        {
+          "k": "milestone",
+          "for": "all",
+          "text": {
+            "vi": "Bé đã ăn dặm xong khi nhai được thức ăn có hình dạng và phần lớn năng lượng đến từ bữa ăn chứ không phải từ sữa (Nhật).",
+            "en": "Weaning is complete when your toddler can chew shaped food and gets most of their energy from meals rather than milk (Japan)."
+          },
+          "claims": [
+            "OTH-001"
+          ]
+        }
       ]
     }
   ]

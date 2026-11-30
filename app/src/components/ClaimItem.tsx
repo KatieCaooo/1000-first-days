@@ -28,29 +28,36 @@ export function ClaimItem({ claim }: { claim: Claim }) {
   );
 }
 
+/** `id` may be several claim IDs joined by commas (one source chip can stand for several facts). */
 export function ClaimSheet({ id, onClose }: { id: string; onClose: () => void }) {
   const { lang, tr } = useApp();
-  const c = claimById.get(id);
-  if (!c) return null;
-  const topic = TOPIC_LABEL[c.topic];
+  const list = id.split(',').map((x) => claimById.get(x)).filter((c): c is NonNullable<typeof c> => !!c);
+  if (!list.length) return null;
   return (
     <div className="sheet-backdrop" onClick={onClose}>
       <div className="sheet" role="dialog" aria-modal="true" onClick={(e) => e.stopPropagation()}>
         <div className="sheet-head">
-          <span>{topic?.icon} {topic?.[lang]} · {c.id}</span>
+          <CountryTag country={list[0].country} />
           <button className="icon-btn" onClick={onClose} aria-label={tr('close')}>✕</button>
         </div>
-        <CountryTag country={c.country} />
-        <p className="sheet-statement">{c[lang]}</p>
-        {lang === 'vi' && c.viStatus === 'needs_review' && <p className="muted small">ⓘ {tr('viNeedsReview')}</p>}
-        <dl className="cite">
-          <dt>{tr('source')}</dt><dd>{c.sourceTitle}</dd>
-          <dt>{tr('location')}</dt><dd>{c.location}</dd>
-          {c.quote && (<><dt>{tr('quote')}</dt><dd><blockquote lang={c.quoteLang}>{c.quote}</blockquote></dd></>)}
-          {c.units && (<><dt>{tr('units')}</dt><dd>{c.units}</dd></>)}
-          <dt>{tr('checked')}</dt><dd>{c.checked}</dd>
-        </dl>
-        <a className="btn btn-ghost" href={c.url} target="_blank" rel="noreferrer">🔗 {tr('openSource')}</a>
+        {list.map((c) => {
+          const topic = TOPIC_LABEL[c.topic];
+          return (
+            <div key={c.id} className="sheet-claim">
+              <div className="muted small">{topic?.icon} {topic?.[lang]} · {c.id}</div>
+              <p className="sheet-statement">{c[lang]}</p>
+              {lang === 'vi' && c.viStatus === 'needs_review' && <p className="muted small">ⓘ {tr('viNeedsReview')}</p>}
+              <dl className="cite">
+                <dt>{tr('source')}</dt><dd>{c.sourceTitle}</dd>
+                <dt>{tr('location')}</dt><dd>{c.location}</dd>
+                {c.quote && (<><dt>{tr('quote')}</dt><dd><blockquote lang={c.quoteLang}>{c.quote}</blockquote></dd></>)}
+                {c.units && (<><dt>{tr('units')}</dt><dd>{c.units}</dd></>)}
+                <dt>{tr('checked')}</dt><dd>{c.checked}</dd>
+              </dl>
+              <a className="btn btn-ghost" href={c.url} target="_blank" rel="noreferrer">🔗 {tr('openSource')}</a>
+            </div>
+          );
+        })}
         <p className="verify">{tr('verifyLine')}</p>
       </div>
     </div>

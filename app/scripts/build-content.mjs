@@ -60,7 +60,7 @@ const { stages } = JSON.parse(readFileSync(join(root, 'content', 'stages.json'),
 const { foods } = JSON.parse(readFileSync(join(root, 'content', 'foods.json'), 'utf8'));
 
 const missing = [];
-for (const s of stages) for (const id of [...s.claims, ...(s.breast?.claims ?? [])]) if (!ids.has(id)) missing.push(`stage ${s.id}: ${id}`);
+for (const s of stages) for (const id of [...s.claims, ...(s.breast?.claims ?? []), ...(s.plan ?? []).flatMap((r) => r.claims)]) if (!ids.has(id)) missing.push(`stage ${s.id}: ${id}`);
 for (const f of foods) {
   for (const r of f.rules) for (const id of r.claims) if (!ids.has(id)) missing.push(`food ${f.id}: ${id}`);
   for (const w of f.warnings ?? []) for (const id of w.claims) if (!ids.has(id)) missing.push(`food ${f.id} warning: ${id}`);

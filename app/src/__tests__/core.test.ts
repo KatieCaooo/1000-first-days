@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { ageInfo, addDays } from '../lib/age';
 import { norm, search } from '../lib/search';
-import { claimById, claimsForAge, foods, ruleVerdict, stageForWeek, stageSummary, stages, weeksToAge, PRIORITY } from '../lib/content';
+import { claimById, claimsForAge, formulaPerDay, foods, planFor, ruleVerdict, stageForWeek, stageSummary, stages, weeksToAge, PRIORITY } from '../lib/content';
 
 describe('age', () => {
   const now = new Date(2026, 10, 30); // 30 Nov 2026
@@ -99,7 +99,7 @@ describe('breastfed summaries and month wording', () => {
   });
   it('formula/mixed babies keep the default summary', () => {
     const s = stages.find((x) => x.id === 'm7-8')!;
-    expect(stageSummary(s, 'formula').headline.en).toMatch(/600 ml/);
+    expect(stageSummary(s, 'formula').headline.en).not.toBe(stageSummary(s, 'breast').headline.en);
     expect(stageSummary(s, 'mixed')).toBe(s);
   });
   it('every rule week used by foods converts to months/years', () => {
@@ -108,5 +108,30 @@ describe('breastfed summaries and month wording', () => {
   });
   it('honey: avoid until 12 months', () => {
     expect(weeksToAge(52)).toEqual({ months: 12 });
+  });
+});
+
+describe("your baby's day", () => {
+  it('every stage has a plan with milk guidance, every row cited with real claims', () => {
+    for (const s of stages) {
+      expect(s.plan.some((r) => r.k === 'milk'), s.id).toBe(true);
+      for (const r of s.plan) {
+        expect(r.claims.length, `${s.id} ${r.k}`).toBeGreaterThan(0);
+        for (const id of r.claims) expect(claimById.has(id), id).toBe(true);
+      }
+    }
+  });
+  it('breastfed babies see no formula rows; mixed see both', () => {
+    const s = stages.find((x) => x.id === 'm7-8')!;
+    expect(planFor(s, 'breast').some((r) => r.for === 'formula')).toBe(false);
+    expect(planFor(s, 'mixed').filter((r) => r.k === 'milk').length).toBe(2);
+  });
+  it('every stage from week 19 states amounts in ml or g', () => {
+    for (const s of stages.filter((x) => x.from >= 19))
+      expect(s.plan.map((r) => r.text.vi).join(' '), s.id).toMatch(/\d+\s*(ml|g)\b/);
+  });
+  it('formula per kg: 5 kg → 750–1000 ml/day, flags the ~960 ml cap', () => {
+    expect(formulaPerDay(5)).toEqual({ lo: 750, hi: 1000, overCap: true });
+    expect(formulaPerDay(4)).toEqual({ lo: 600, hi: 800, overCap: false });
   });
 });

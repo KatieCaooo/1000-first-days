@@ -3,6 +3,22 @@ import type { Lang } from './content';
 export const DISCLAIMER_VERSION = '0.1';
 
 const STR = {
+  planTitle: { vi: 'Mỗi ngày của bé', en: "Your baby's day" },
+  planBreast: { vi: 'Bú mẹ', en: 'Breastfed' },
+  planFormula: { vi: 'Sữa công thức', en: 'Formula' },
+  calcFor: { vi: 'Bé {kg} kg → khoảng {lo}–{hi} ml mỗi NGÀY', en: 'Baby {kg} kg → about {lo}–{hi} ml per DAY' },
+  calcCap: { vi: 'Con số trên vượt ~960 ml: Mỹ (AAP) khuyên thường không quá ~960 ml/ngày. Hỏi bác sĩ nếu bé luôn đòi nhiều hơn.', en: 'This is above ~960 ml: the US AAP says usually no more than ~960 ml a day. Ask your doctor if the baby always wants more.' },
+  calcAddWeight: { vi: 'Nhập cân nặng của bé trong Cài đặt để tính ra ml/ngày.', en: "Add your baby's weight in Settings to calculate ml per day." },
+  calcOld: { vi: 'Cân nặng đo ngày {d}: nên cập nhật.', en: 'Weight from {d}: worth updating.' },
+  weight: { vi: 'Cân nặng gần nhất (kg, không bắt buộc)', en: 'Latest weight (kg, optional)' },
+  weightHint: { vi: 'Chỉ dùng để tính lượng sữa công thức theo kg. Lưu trên máy này.', en: 'Used only to calculate formula per kg. Stays on this device.' },
+  stageProgress: { vi: 'Tuần {i}/{n} của giai đoạn', en: 'Week {i} of {n} in this stage' },
+  sameAllStage: { vi: 'Hướng dẫn chính thức chia theo tháng, nên các tuần trong cùng giai đoạn giống nhau.', en: 'Official guidance is given by month, so weeks within a stage are the same.' },
+  comingUp: { vi: 'Sắp tới, từ tuần {w}', en: 'Coming up, from week {w}' },
+  inWeeks: { vi: 'còn {n} tuần', en: 'in {n} weeks' },
+  newThisStage: { vi: 'Mới ở giai đoạn này', en: 'New in this stage' },
+  stillApplies: { vi: 'Vẫn áp dụng từ trước ({n})', en: 'Still applies from before ({n})' },
+  allDetails: { vi: 'Chi tiết & nguồn', en: 'Details & sources' },
   appName: { vi: '1000 Ngày Đầu Đời', en: '1000 First Days' },
   tabWeek: { vi: 'Tuần này', en: 'This week' },
   tabSearch: { vi: 'Tra cứu', en: 'Search' },
@@ -147,3 +163,22 @@ export const TOPIC_LABEL: Record<string, { vi: string; en: string; icon: string 
   commercial: { vi: 'Đồ ăn sẵn', en: 'Ready-made food', icon: '🛒' },
 };
 export const TOPIC_ORDER = ['milk', 'start', 'meals', 'amount', 'texture', 'foods', 'method', 'seasoning', 'allergy', 'safety', 'water', 'milestone', 'sick', 'commercial'];
+
+export const PLAN_LABEL: Record<string, { vi: string; en: string; icon: string }> = {
+  milk: { vi: 'Sữa', en: 'Milk', icon: '🍼' },
+  feeds: { vi: 'Cữ bú', en: 'Feeds', icon: '⏰' },
+  enough: { vi: 'Đủ sữa?', en: 'Enough milk?', icon: '✅' },
+  hunger: { vi: 'Dấu hiệu đói', en: 'Hunger signs', icon: '👶' },
+  solids: { vi: 'Ăn dặm', en: 'Solids', icon: '🌱' },
+  ready: { vi: 'Sẵn sàng?', en: 'Ready?', icon: '👀' },
+  drinks: { vi: 'Đồ uống', en: 'Drinks', icon: '🧃' },
+  meals: { vi: 'Số bữa', en: 'Meals', icon: '🍽️' },
+  amount: { vi: 'Lượng', en: 'Amount', icon: '📏' },
+  portion: { vi: 'Một bữa', en: 'One meal', icon: '⚖️' },
+  texture: { vi: 'Độ thô', en: 'Texture', icon: '🥄' },
+  foods: { vi: 'Món ăn', en: 'Foods', icon: '🥕' },
+  method: { vi: 'Cách ăn', en: 'How', icon: '🙌' },
+  seasoning: { vi: 'Gia vị', en: 'Seasoning', icon: '🧂' },
+  water: { vi: 'Nước', en: 'Water', icon: '💧' },
+  milestone: { vi: 'Cột mốc', en: 'Milestone', icon: '🎓' },
+};
