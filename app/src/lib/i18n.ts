@@ -182,3 +182,14 @@ export const PLAN_LABEL: Record<string, { vi: string; en: string; icon: string }
   water: { vi: 'Nước', en: 'Water', icon: '💧' },
   milestone: { vi: 'Cột mốc', en: 'Milestone', icon: '🎓' },
 };
+
+export const KEY_LABEL: Record<string, { vi: string; en: string; icon: string }> = {
+  milkDay: { vi: 'Sữa mỗi ngày', en: 'Milk per day', icon: '🍼' },
+  perFeed: { vi: 'Mỗi cữ bú', en: 'Per feed', icon: '🍼' },
+  feeds: { vi: 'Số cữ', en: 'Feeds', icon: '⏰' },
+  enough: { vi: 'Đủ sữa khi', en: 'Enough milk', icon: '✅' },
+  solids: { vi: 'Ăn dặm', en: 'Solids', icon: '🌱' },
+  meals: { vi: 'Số bữa ăn dặm', en: 'Solid meals', icon: '🍽️' },
+  perMeal: { vi: 'Mỗi bữa', en: 'Per meal', icon: '🥣' },
+  texture: { vi: 'Độ thô', en: 'Texture', icon: '🥄' },
+};

@@ -11,9 +11,9 @@ export interface Claim {
   location: string; units: string; status: string; checked: string; notes: string;
 }
 export interface Stage {
-  id: string; from: number; to: number; title: L10n; headline: L10n; claims: string[];
-  /** Variant without formula amounts, shown when the baby is breastfed. */
-  breast?: { headline: L10n; claims: string[] };
+  id: string; from: number; to: number; title: L10n;
+  /** Hero card: the key numbers (milk per day, meals, amount per meal, texture), each cited. */
+  keys: KeyFact[];
   /** "Your baby's day": concrete amounts per stage, each row cited. */
   plan: PlanRow[];
 }
@@ -35,9 +35,12 @@ export function formulaPerDay(kg: number): { lo: number; hi: number; overCap: bo
   return { lo, hi, overCap: hi > FORMULA_CAP_ML };
 }
 
-/** Headline + citations for a stage, using the breastfed variant when it applies. */
-export function stageSummary(stage: Stage, feeding: Feeding | undefined): { headline: L10n; claims: string[] } {
-  return feeding === 'breast' && stage.breast ? stage.breast : stage;
+export type KeyKind = 'milkDay' | 'perFeed' | 'feeds' | 'enough' | 'solids' | 'meals' | 'perMeal' | 'texture';
+export interface KeyFact { k: KeyKind; for: 'all' | 'breast' | 'formula'; value: L10n; claims: string[] }
+
+/** Key facts for this baby (mixed or unknown feeding sees both breast and formula rows). */
+export function keysFor(stage: Stage, feeding: Feeding | undefined): KeyFact[] {
+  return stage.keys.filter((r) => r.for === 'all' || !feeding || feeding === 'mixed' || r.for === feeding);
 }
 
 /** Completed weeks → "6 months" / "12 months" / "5 years" when it lines up with a month, else null. */

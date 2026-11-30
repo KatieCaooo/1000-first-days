@@ -55,7 +55,7 @@ function score(text: string, terms: string[], words: string[]): number {
 export interface SearchResults { foods: Food[]; stages: Stage[]; claims: Claim[] }
 
 const foodIndex = foods.map((f) => ({ f, text: norm([f.name.vi, f.name.en, ...f.aliases].join(' ')) }));
-const stageIndex = stages.map((s) => ({ s, text: norm([s.title.vi, s.title.en, s.headline.vi, s.headline.en].join(' ')) }));
+const stageIndex = stages.map((s) => ({ s, text: norm([s.title.vi, s.title.en, ...s.keys.flatMap((k) => [k.value.vi, k.value.en])].join(' ')) }));
 const claimIndex = claims.map((c) => ({ c, text: norm([c.vi, c.en, c.topic].join(' ')) }));
 
 /**

@@ -147,3 +147,21 @@ label.check input { width: 22px; height: 22px; }
 .plan-row p, .headline { overflow-wrap: anywhere; }
 .page { min-width: 0; max-width: 100%; overflow-x: hidden; }
 .sheet-claim + .sheet-claim { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 12px; }
+
+/* Topic paragraphs with numbered references */
+.topic-block { margin: 8px 0; }
+.topic-para { margin: 6px 0; line-height: 1.65; }
+.ref { background: none; border: 0; padding: 0 1px; color: var(--primary-strong, var(--primary)); font: inherit; font-size: .72rem; font-weight: 700; cursor: pointer; }
+.refs { list-style: none; margin: 12px 0 0; padding: 10px 0 0; border-top: 1px dashed var(--line); display: grid; gap: 6px; }
+.ref-line { display: block; width: 100%; text-align: left; background: none; border: 0; padding: 0; color: inherit; font: inherit; font-size: .8rem; cursor: pointer; }
+.ref-n { font-weight: 700; color: var(--primary-strong, var(--primary)); }
+.ref-title { color: var(--muted, inherit); }
+.ref-loc { display: block; margin-left: 2.2em; font-size: .75rem; opacity: .75; }
+.alert-danger { background: var(--warn-bg); color: var(--warn-ink); border: 2px solid var(--danger); }
+
+/* Hero key facts */
+.keys { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 10px 0 4px; }
+.key { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 8px 10px; min-width: 0; }
+.key dt { font-size: .75rem; font-weight: 700; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.key dd { margin: 2px 0 0; font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
+.keys-compact .key dd { font-weight: 500; font-size: .9rem; }

@@ -1,31 +1,66 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { byPriority, claimById, claimsForAge, formulaPerDay, planFor, stageForWeek, stageSummary, stages, type Claim, type PlanRow, type Stage } from '../lib/content';
+import { byPriority, claimById, claimsForAge, formulaPerDay, planFor, stageForWeek, keysFor, stages, type Claim, type PlanRow, type Stage } from '../lib/content';
 import { MAX_WEEK } from '../lib/age';
 import { useApp } from '../lib/appContext';
-import { PLAN_LABEL, TOPIC_LABEL, TOPIC_ORDER } from '../lib/i18n';
-import { ClaimItem, CountryTag } from './ClaimItem';
+import { KEY_LABEL, PLAN_LABEL, TOPIC_LABEL, TOPIC_ORDER } from '../lib/i18n';
+import { CountryTag } from './ClaimItem';
 
+const SERIOUS = new Set(['warning', 'emergency', 'safety', 'limit']);
+
+/**
+ * One topic = one readable paragraph per source (international first), small [n] markers,
+ * and a numbered source list underneath. Warnings stay in a highlighted box.
+ */
 function TopicSection({ topic, items }: { topic: string; items: Claim[] }) {
-  const { lang, tr } = useApp();
+  const { lang, tr, openClaim } = useApp();
   const [open, setOpen] = useState(false);
   const sorted = [...items].sort(byPriority);
-  const top = sorted[0].country;
-  const main = sorted.filter((c) => c.country === top);
-  const others = sorted.filter((c) => c.country !== top);
+  const countries = [...new Set(sorted.map((c) => c.country))];
+  const shownCountries = open ? countries : countries.slice(0, 1);
+  const shown = sorted.filter((c) => shownCountries.includes(c.country));
+  const num = new Map(shown.map((c, i) => [c.id, i + 1]));
   const label = TOPIC_LABEL[topic];
+  const Ref = ({ c }: { c: Claim }) => (
+    <sup><button className="ref" onClick={() => openClaim(c.id)} aria-label={`${tr('source')} ${num.get(c.id)}`}>[{num.get(c.id)}]</button></sup>
+  );
+  const sentence = (c: Claim) => (
+    <span key={c.id}>
+      {c.feeding === 'eczema' && <em>({tr('ifEczema')}) </em>}{c[lang]}<Ref c={c} />{' '}
+    </span>
+  );
   return (
     <section className="card topic">
       <h3>{label?.icon} {label?.[lang] ?? topic}</h3>
-      <ul className="claims">{main.map((c) => <ClaimItem key={c.id} claim={c} />)}</ul>
-      {others.length > 0 && (
-        <>
-          <button className="more-btn" onClick={() => setOpen(!open)} aria-expanded={open}>
-            {open ? tr('hideOthers') : tr('otherGuidelines', { n: others.length })}
-            {!open && <span className="mini-tags">{[...new Set(others.map((o) => o.country))].map((c) => <CountryTag key={c} country={c} />)}</span>}
-          </button>
-          {open && <ul className="claims">{others.map((c) => <ClaimItem key={c.id} claim={c} />)}</ul>}
-        </>
+      {shownCountries.map((country) => {
+        const mine = shown.filter((c) => c.country === country);
+        const normal = mine.filter((c) => !SERIOUS.has(c.type));
+        const serious = mine.filter((c) => SERIOUS.has(c.type));
+        return (
+          <div key={country} className="topic-block">
+            {countries.length > 1 && <CountryTag country={country} />}
+            {normal.length > 0 && <p className="topic-para">{normal.map(sentence)}</p>}
+            {serious.map((c) => (
+              <div key={c.id} className={`alert ${c.type === 'emergency' ? 'alert-danger' : 'alert-warn'}`}>⚠️ {sentence(c)}</div>
+            ))}
+          </div>
+        );
+      })}
+      {countries.length > 1 && (
+        <button className="more-btn" onClick={() => setOpen(!open)} aria-expanded={open}>
+          {open ? tr('hideOthers') : tr('otherGuidelines', { n: sorted.length - shown.length })}
+          {!open && <span className="mini-tags">{countries.slice(1).map((c) => <CountryTag key={c} country={c} />)}</span>}
+        </button>
       )}
+      <ol className="refs">
+        {shown.map((c) => (
+          <li key={c.id}>
+            <button className="ref-line" onClick={() => openClaim(c.id)}>
+              <span className="ref-n">[{num.get(c.id)}]</span> <CountryTag country={c.country} /> <span className="ref-title">{c.sourceTitle}</span>
+              <span className="ref-loc">{c.location}</span>
+            </button>
+          </li>
+        ))}
+      </ol>
     </section>
   );
 }
@@ -53,7 +88,6 @@ export function WeekView({ week, onPick }: { week: number; onPick: (w: number) =
   const { lang, tr, age, profile, openClaim } = useApp();
   const current = age ? Math.min(age.weekOfLife, MAX_WEEK) : undefined;
   const stage = stageForWeek(week);
-  const summary = stageSummary(stage, profile?.feeding);
   const { fresh, ongoing } = useMemo(() => {
     const now = claimsForAge(week - 1, profile?.feeding);
     // "New" = guidance that starts anywhere within this stage (guidelines are monthly, weeks aren't).
@@ -85,13 +119,10 @@ export function WeekView({ week, onPick }: { week: number; onPick: (w: number) =
       <section className="card hero">
         <div className="hero-week">{tr('weekN', { n: week })}</div>
         <h2>{stage.title[lang]}</h2>
-        <p className="headline">{summary.headline[lang]}</p>
+        <KeyFacts stage={stage} />
         {stage.to > stage.from && (
           <p className="muted small">{tr('stageProgress', { i: week - stage.from + 1, n: stage.to - stage.from + 1 })} · {tr('sameAllStage')}</p>
         )}
-        <div className="hero-cites">
-          <Cites ids={summary.claims} />
-        </div>
       </section>
       <PlanCard stage={stage} />
       {next && <ComingUp stage={next} weeksAway={next.from - week} />}
@@ -175,7 +206,26 @@ function ComingUp({ stage, weeksAway }: { stage: Stage; weeksAway: number }) {
     <section className="card coming">
       <div className="muted small">⏭️ {tr('comingUp', { w: stage.from })}{weeksAway > 0 && ` · ${tr('inWeeks', { n: weeksAway })}`}</div>
       <strong>{stage.title[lang]}</strong>
-      <p>{stageSummary(stage, profile?.feeding).headline[lang]}</p>
+      <KeyFacts stage={stage} compact />
     </section>
+  );
+}
+
+function KeyFacts({ stage, compact }: { stage: Stage; compact?: boolean }) {
+  const { lang, tr, profile } = useApp();
+  const rows = keysFor(stage, profile?.feeding);
+  const showFor = !profile || profile.feeding === 'mixed';
+  return (
+    <dl className={`keys ${compact ? 'keys-compact' : ''}`}>
+      {rows.map((r, i) => (
+        <div key={i} className="key">
+          <dt>
+            {KEY_LABEL[r.k].icon} {KEY_LABEL[r.k][lang]}
+            {showFor && r.for !== 'all' && <span className="tag">{tr(r.for === 'breast' ? 'planBreast' : 'planFormula')}</span>}
+          </dt>
+          <dd>{r.value[lang]} {!compact && <Cites ids={r.claims} />}</dd>
+        </div>
+      ))}
+    </dl>
   );
 }

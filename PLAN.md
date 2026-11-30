@@ -493,3 +493,9 @@ Code in **`app/`** (see `app/README.md`). React + TypeScript + Vite PWA.
 - **Details & sources:** only facts that start in this stage are shown; older ones are collapsed under "Vẫn áp dụng từ trước (n)".
 - Tests: 27 (plan rows cited, breastfed sees no formula rows, every stage from week 19 has ml/g amounts, per-kg maths).
 - `review/vi-review.csv` re-exported (now includes daily_plan rows).
+
+### v0.4 (2026-12-01): readable facts + concrete hero card
+- **Topic sections** ("Details & sources") render as one paragraph per source country, with [n] reference markers and a numbered source list (document, page, section) at the bottom; warnings stay in highlighted boxes.
+- **All 151 claims rewritten** (VI + EN) as natural sentences: same numbers, same meaning, no country prefixes (the source tag shows it), no ALL-CAPS. Quotes, locations and links unchanged. vi_status stays `needs_review`.
+- **Hero card = key numbers, not slogans** (user: "đừng ghi mấy câu chung chung"): `keys` in stages.json replaces `headline`/`breast`. From 6 months every stage shows **milk per day (ml) · solid meals per day · ml per meal · texture**; before 6 months: per-feed ml / feeds per day / ml×kg rule / "no solids yet". Each value is cited; breastfed babies see breast-milk rows only (VN Bảng 8 ml/day applies to breast milk too). The "Coming up" card shows the next stage's numbers.
+- Tests updated (27): every stage ≥ 6 months has the 4 key facts with ml; breastfed sees no formula rows.

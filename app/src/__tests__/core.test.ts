@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { ageInfo, addDays } from '../lib/age';
 import { norm, search } from '../lib/search';
-import { claimById, claimsForAge, formulaPerDay, foods, planFor, ruleVerdict, stageForWeek, stageSummary, stages, weeksToAge, PRIORITY } from '../lib/content';
+import { claimById, claimsForAge, formulaPerDay, foods, planFor, ruleVerdict, stageForWeek, keysFor, stages, weeksToAge, PRIORITY } from '../lib/content';
 
 describe('age', () => {
   const now = new Date(2026, 10, 30); // 30 Nov 2026
@@ -91,16 +91,18 @@ describe('safety + search fixes', () => {
 });
 
 describe('breastfed summaries and month wording', () => {
-  it('breastfed babies never see formula amounts in the weekly summary', () => {
+  it('hero key facts: breastfed babies see no formula rows; every stage from 6 months has milk/day, meals, per meal, texture', () => {
     for (const s of stages) {
-      const h = stageSummary(s, 'breast').headline;
-      expect(`${h.en} ${h.vi}`, s.id).not.toMatch(/formula|công thức|\d+\s*ml/i);
+      expect(keysFor(s, 'breast').some((k) => k.for === 'formula'), s.id).toBe(false);
+      for (const k of keysFor(s, 'breast')) expect(`${k.value.vi} ${k.value.en}`, s.id).not.toMatch(/formula|công thức/i);
+      if (s.from >= 27) for (const kind of ['milkDay', 'meals', 'perMeal', 'texture'])
+        expect(s.keys.some((k) => k.k === kind), `${s.id} ${kind}`).toBe(true);
+      for (const k of s.keys) for (const id of k.claims) expect(claimById.has(id), id).toBe(true);
     }
   });
-  it('formula/mixed babies keep the default summary', () => {
-    const s = stages.find((x) => x.id === 'm7-8')!;
-    expect(stageSummary(s, 'formula').headline.en).not.toBe(stageSummary(s, 'breast').headline.en);
-    expect(stageSummary(s, 'mixed')).toBe(s);
+  it('from 6 months, milk/day and per-meal values contain ml', () => {
+    for (const s of stages.filter((x) => x.from >= 27))
+      for (const k of s.keys.filter((x) => x.k === 'milkDay' || x.k === 'perMeal')) expect(k.value.vi, s.id).toMatch(/\d+\s*ml/);
   });
   it('every rule week used by foods converts to months/years', () => {
     for (const f of foods) for (const r of f.rules)
