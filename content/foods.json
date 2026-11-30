@@ -1,0 +1,1244 @@
+{
+  "_note": "Food list for search, 'Can my baby eat...?' and allergen badges. Ages ('from'/'until') are COMPLETED WEEKS (same as claims.csv: 26 = 6 months, 52 = 12 months, 260 = 5 years). kind: ready (OK from 'from') · avoid (not before 'until') · limit · caution (always take care). Every rule must cite claims. Optional 'feeding': 'not_breastfed' limits a rule to babies who are not breastfed.",
+  "foods": [
+    {
+      "id": "honey",
+      "name": {
+        "vi": "Mật ong",
+        "en": "Honey"
+      },
+      "aliases": [
+        "mat ong",
+        "honey"
+      ],
+      "allergen": false,
+      "rules": [
+        {
+          "country": "JP",
+          "kind": "avoid",
+          "until": 52,
+          "note": {
+            "vi": "Không cho trẻ dưới 1 tuổi: nguy cơ ngộ độc botulinum.",
+            "en": "Not before 1 year: risk of infant botulism."
+          },
+          "claims": [
+            "SAF-001"
+          ]
+        },
+        {
+          "country": "VN",
+          "kind": "avoid",
+          "until": 52,
+          "note": {
+            "vi": "Không cho trẻ dưới 1 tuổi.",
+            "en": "Not before 1 year."
+          },
+          "claims": [
+            "SAF-002"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cows-milk",
+      "name": {
+        "vi": "Sữa bò (làm đồ uống)",
+        "en": "Cow's milk (as a drink)"
+      },
+      "aliases": [
+        "sua bo",
+        "sua tuoi",
+        "cow milk",
+        "whole milk"
+      ],
+      "allergen": true,
+      "allergenClaims": [
+        "ALG-016",
+        "ALG-007"
+      ],
+      "rules": [
+        {
+          "country": "WHO",
+          "kind": "ready",
+          "from": 26,
+          "note": {
+            "vi": "Trẻ KHÔNG bú mẹ 6–11 tháng: có thể dùng sữa công thức hoặc sữa động vật nguyên kem (khuyến nghị có điều kiện).",
+            "en": "Infants NOT breastfed, 6–11 months: formula or full-fat animal milk (conditional recommendation)."
+          },
+          "claims": [
+            "MLK-034"
+          ],
+          "feeding": "not_breastfed"
+        },
+        {
+          "country": "UK",
+          "kind": "avoid",
+          "until": 52,
+          "note": {
+            "vi": "Dùng để nấu từ ~6 tháng, nhưng chưa làm đồ uống chính trước 12 tháng.",
+            "en": "OK in cooking from ~6 months, but not as a main drink before 12 months."
+          },
+          "claims": [
+            "MLK-033"
+          ]
+        },
+        {
+          "country": "US",
+          "kind": "ready",
+          "from": 52,
+          "note": {
+            "vi": "Từ 12 tháng, chuyển dần từ sữa công thức sang sữa bò nguyên kem.",
+            "en": "From 12 months, switch gradually from formula to whole cow's milk."
+          },
+          "claims": [
+            "MLK-031"
+          ]
+        },
+        {
+          "country": "JP",
+          "kind": "avoid",
+          "until": 52,
+          "note": {
+            "vi": "Làm đồ uống: sau 1 tuổi (phòng thiếu máu thiếu sắt).",
+            "en": "As a drink: after 1 year (to prevent iron-deficiency anaemia)."
+          },
+          "claims": [
+            "MLK-032"
+          ]
+        },
+        {
+          "country": "VN",
+          "kind": "avoid",
+          "until": 52,
+          "note": {
+            "vi": "Dưới 12 tháng dùng sữa mẹ là chính; từ 12 tháng có thể dùng sữa động vật tiệt trùng.",
+            "en": "Under 12 months breast milk is the main milk; from 12 months pasteurised animal milk."
+          },
+          "claims": [
+            "MLK-029"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rice-porridge",
+      "name": {
+        "vi": "Cháo / bột gạo",
+        "en": "Rice porridge"
+      },
+      "aliases": [
+        "chao",
+        "bot",
+        "chao trang",
+        "porridge",
+        "rice"
+      ],
+      "allergen": false,
+      "rules": [
+        {
+          "country": "WHO",
+          "kind": "ready",
+          "from": 26,
+          "note": {
+            "vi": "Bắt đầu ăn dặm khi tròn 6 tháng.",
+            "en": "Solids start at 6 months."
+          },
+          "claims": [
+            "SOL-003"
+          ]
+        },
+        {
+          "country": "JP",
+          "kind": "ready",
+          "from": 22,
+          "note": {
+            "vi": "Món đầu tiên: cháo, từng thìa một.",
+            "en": "First food: rice porridge, 1 spoon at a time."
+          },
+          "claims": [
+            "FOD-001"
+          ]
+        },
+        {
+          "country": "VN",
+          "kind": "ready",
+          "from": 26,
+          "note": {
+            "vi": "Bắt đầu từ 1 thìa bột/cháo nghiền nhuyễn; bột phải đặc, không loãng.",
+            "en": "Start with 1 spoon of smooth porridge; keep it thick, not runny."
+          },
+          "claims": [
+            "FOD-004",
+            "TEX-007"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egg-yolk",
+      "name": {
+        "vi": "Lòng đỏ trứng",
+        "en": "Egg yolk"
+      },
+      "aliases": [
+        "long do trung",
+        "trung",
+        "egg",
+        "yolk"
+      ],
+      "allergen": true,
+      "allergenClaims": [
+        "ALG-016",
+        "ALG-007",
+        "ALG-024"
+      ],
+      "rules": [
+        {
+          "country": "UK",
+          "kind": "ready",
+          "from": 26,
+          "note": {
+            "vi": "Trứng là thực phẩm dễ gây dị ứng; có thể cho ăn từ ~6 tháng, từng loại một.",
+            "en": "Egg is an allergen; can be introduced from ~6 months, one at a time."
+          },
+          "claims": [
+            "ALG-016"
+          ]
+        },
+        {
+          "country": "JP",
+          "kind": "ready",
+          "from": 22,
+          "note": {
+            "vi": "Lòng đỏ trứng luộc chín kỹ, sau cháo, rau, đậu phụ, cá trắng.",
+            "en": "Hard-boiled egg yolk, after porridge, vegetables, tofu and white fish."
+          },
+          "claims": [
+            "FOD-001"
+          ]
+        },
+        {
+          "country": "VN",
+          "kind": "ready",
+          "from": 26,
+          "note": {
+            "vi": "Lòng đỏ trứng gà là một trong những món đạm đầu tiên.",
+            "en": "Egg yolk is one of the first protein foods."
+          },
+          "claims": [
+            "FOD-004"
+          ]
+        }
+      ],
+      "warnings": [
+        {
+          "note": {
+            "vi": "Bé bị chàm (viêm da cơ địa)? Hỏi bác sĩ TRƯỚC khi cho ăn trứng.",
+            "en": "Baby has eczema? Talk to your doctor BEFORE starting egg."
+          },
+          "claims": [
+            "ALG-003",
+            "ALG-015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "whole-egg",
+      "name": {
+        "vi": "Trứng cả quả (cả lòng trắng)",
+        "en": "Whole egg (incl. white)"
+      },
+      "aliases": [
+        "trung ga",
+        "long trang",
+        "trung ca qua",
+        "whole egg",
+        "egg white"
+      ],
+      "allergen": true,
+      "allergenClaims": [
+        "ALG-016",
+        "ALG-007",
+        "ALG-024"
+      ],
+      "rules": [
+        {
+          "country": "UK",
+          "kind": "ready",
+          "from": 26,
+          "note": {
+            "vi": "Có thể cho ăn từ ~6 tháng như thực phẩm khác; trứng không có dấu Sư tử Anh phải nấu chín kỹ.",
+            "en": "Can be introduced from ~6 months; eggs without the UK Lion stamp must be well cooked."
+          },
+          "claims": [
+            "ALG-016"
+          ]
+        },
+        {
+          "country": "JP",
+          "kind": "ready",
+          "from": 31,
+          "note": {
+            "vi": "Từ lòng đỏ chuyển dần sang cả quả; 7–8 tháng: tối đa 1/3 quả mỗi bữa.",
+            "en": "From yolk gradually to whole egg; 7–8 months: up to 1/3 egg per meal."
+          },
+          "claims": [
+            "FOD-002",
+            "SOL-021"
+          ]
+        },
+        {
+          "country": "VN",
+          "kind": "avoid",
+          "until": 52,
+          "note": {
+            "vi": "Dưới 12 tháng chỉ dùng lòng đỏ.",
+            "en": "Under 12 months, yolk only."
+          },
+          "claims": [
+            "FOD-009"
+          ]
+        }
+      ],
+      "warnings": [
+        {
+          "note": {
+            "vi": "Bé bị chàm? Hỏi bác sĩ trước khi cho ăn trứng. Nghi dị ứng trứng: tuyệt đối không tự cho ăn.",
+            "en": "Eczema? Ask your doctor before egg. Suspected egg allergy: never give egg yourself."
+          },
+          "claims": [
+            "ALG-003",
+            "ALG-004"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tofu",
+      "name": {
+        "vi": "Đậu phụ",
+        "en": "Tofu"
+      },
+      "aliases": [
+        "dau phu",
+        "dau hu",
+        "tofu",
+        "dau nanh",
+        "soy"
+      ],
+      "allergen": true,
+      "allergenClaims": [
+        "ALG-016",
+        "ALG-007"
+      ],
+      "rules": [
+        {
+          "country": "UK",
+          "kind": "ready",
+          "from": 26,
+          "note": {
+            "vi": "Đậu nành là thực phẩm dễ gây dị ứng; có thể cho ăn từ ~6 tháng, từng loại một.",
+            "en": "Soya is an allergen; can be introduced from ~6 months, one at a time."
+          },
+          "claims": [
+            "ALG-016"
+          ]
+        },
+        {
+          "country": "JP",
+          "kind": "ready",
+          "from": 22,
+          "note": {
+            "vi": "Đậu phụ nghiền, sau cháo và rau.",
+            "en": "Mashed tofu, after porridge and vegetables."
+          },
+          "claims": [
+            "FOD-001"
+          ]
+        },
+        {
+          "country": "VN",
+          "kind": "ready",
+          "from": 26,
+          "note": {
+            "vi": "Một trong những món đạm đầu tiên.",
+            "en": "One of the first protein foods."
+          },
+          "claims": [
+            "FOD-004"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "white-fish",
+      "name": {
+        "vi": "Cá thịt trắng",
+        "en": "White fish"
+      },
+      "aliases": [
+        "ca",
+        "ca trang",
+        "fish",
+        "ca loc",
+        "ca qua"
+      ],
+      "allergen": true,
+      "allergenClaims": [
+        "ALG-016",
+        "ALG-007"
+      ],
+      "rules": [
+        {
+          "country": "UK",
+          "kind": "ready",
+          "from": 26,
+          "note": {
+            "vi": "Cá là thực phẩm dễ gây dị ứng; có thể cho ăn từ ~6 tháng.",
+            "en": "Fish is an allergen; can be introduced from ~6 months."
+          },
+          "claims": [
+            "ALG-016"
+          ]
+        },
+        {
+          "country": "JP",
+          "kind": "ready",
+          "from": 22,
+          "note": {
+            "vi": "Cá thịt trắng trước, sau đó cá thịt đỏ, cá da xanh.",
+            "en": "White fish first, then red, then blue-skinned fish."
+          },
+          "claims": [
+            "FOD-001",
+            "FOD-002"
+          ]
+        },
+        {
+          "country": "VN",
+          "kind": "ready",
+          "from": 26,
+          "note": {
+            "vi": "Thịt hoặc cá 7–10 g mỗi bữa lúc 6 tháng; dùng cá tươi, bỏ da và xương.",
+            "en": "Meat or fish 7–10 g per meal at 6 months; fresh fish, no skin or bones."
+          },
+          "claims": [
+            "SOL-030"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oily-fish",
+      "name": {
+        "vi": "Cá thịt đỏ / cá da xanh",
+        "en": "Red / oily fish"
+      },
+      "aliases": [
+        "ca hoi",
+        "ca thu",
+        "ca ngu",
+        "salmon",
+        "tuna",
+        "mackerel"
+      ],
+      "allergen": true,
+      "allergenClaims": [
+        "ALG-016",
+        "ALG-007"
+      ],
+      "rules": [
+        {
+          "country": "UK",
+          "kind": "ready",
+          "from": 26,
+          "note": {
+            "vi": "Cá có thể cho ăn từ ~6 tháng.",
+            "en": "Fish can be introduced from ~6 months."
+          },
+          "claims": [
+            "ALG-016"
+          ]
+        },
+        {
+          "country": "JP",
+          "kind": "ready",
+          "from": 31,
+          "note": {
+            "vi": "Sau cá thịt trắng, khi ăn dặm tiến triển (từ giai đoạn giữa).",
+            "en": "After white fish, as weaning progresses (from the middle stage)."
+          },
+          "claims": [
+            "FOD-002"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chicken",
+      "name": {
+        "vi": "Thịt gà / thịt nạc",
+        "en": "Chicken / lean meat"
+      },
+      "aliases": [
+        "thit ga",
+        "uc ga",
+        "thit",
+        "thit nac",
+        "chicken",
+        "meat"
+      ],
+      "allergen": false,
+      "rules": [
+        {
+          "country": "WHO",
+          "kind": "ready",
+          "from": 26,
+          "note": {
+            "vi": "Thực phẩm nguồn động vật nên ăn hằng ngày.",
+            "en": "Animal-source foods should be eaten daily."
+          },
+          "claims": [
+            "FOD-007"
+          ]
+        },
+        {
+          "country": "JP",
+          "kind": "ready",
+          "from": 31,
+          "note": {
+            "vi": "Thịt ít mỡ từ 7–8 tháng (10–15 g/bữa); thịt nhiều mỡ cho muộn hơn.",
+            "en": "Lean meat from 7–8 months (10–15 g per meal); fatty meat later."
+          },
+          "claims": [
+            "FOD-002",
+            "SOL-021"
+          ]
+        },
+        {
+          "country": "VN",
+          "kind": "ready",
+          "from": 26,
+          "note": {
+            "vi": "Thịt ức gà là một trong những món đạm đầu tiên.",
+            "en": "Chicken breast is one of the first protein foods."
+          },
+          "claims": [
+            "FOD-004"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shellfish",
+      "name": {
+        "vi": "Tôm, cua, động vật có vỏ",
+        "en": "Shrimp, crab, shellfish"
+      },
+      "aliases": [
+        "tom",
+        "cua",
+        "hai san",
+        "shrimp",
+        "prawn",
+        "crab",
+        "shellfish"
+      ],
+      "allergen": true,
+      "allergenClaims": [
+        "ALG-016",
+        "ALG-007"
+      ],
+      "rules": [
+        {
+          "country": "UK",
+          "kind": "ready",
+          "from": 26,
+          "note": {
+            "vi": "Có thể cho ăn từ ~6 tháng; KHÔNG ăn sống hoặc tái.",
+            "en": "Can be introduced from ~6 months; NEVER raw or lightly cooked."
+          },
+          "claims": [
+            "ALG-016"
+          ]
+        },
+        {
+          "country": "VN",
+          "kind": "caution",
+          "note": {
+            "vi": "Thực phẩm dễ gây dị ứng: cho ăn từng loại một, theo dõi vài ngày.",
+            "en": "Common allergen: one at a time, watch for a few days."
+          },
+          "claims": [
+            "ALG-007",
+            "ALG-014"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peanut",
+      "name": {
+        "vi": "Lạc (đậu phộng)",
+        "en": "Peanut"
+      },
+      "aliases": [
+        "lac",
+        "dau phong",
+        "bo lac",
+        "peanut",
+        "peanut butter"
+      ],
+      "allergen": true,
+      "allergenClaims": [
+        "ALG-016",
+        "ALG-007"
+      ],
+      "rules": [
+        {
+          "country": "WHO",
+          "kind": "caution",
+          "note": {
+            "vi": "Trì hoãn lạc có thể làm TĂNG nguy cơ dị ứng.",
+            "en": "Delaying peanut may INCREASE allergy risk."
+          },
+          "claims": [
+            "ALG-009"
+          ]
+        },
+        {
+          "country": "UK",
+          "kind": "ready",
+          "from": 26,
+          "note": {
+            "vi": "Từ ~6 tháng, dạng xay mịn hoặc bơ lạc, KHÔNG cho ăn cả hạt. Không nên trì hoãn quá 6–12 tháng.",
+            "en": "From ~6 months, finely ground or as peanut butter, NEVER whole. Don't delay beyond 6–12 months."
+          },
+          "claims": [
+            "ALG-016",
+            "ALG-017"
+          ]
+        }
+      ],
+      "warnings": [
+        {
+          "note": {
+            "vi": "Hạt lạc nguyên hạt gây hóc: không cho trẻ dưới 5 tuổi.",
+            "en": "Whole peanuts are a choking risk: not under 5 years."
+          },
+          "claims": [
+            "SAF-003",
+            "SAF-008"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "whole-nuts",
+      "name": {
+        "vi": "Hạt nguyên hạt (điều, óc chó…)",
+        "en": "Whole nuts"
+      },
+      "aliases": [
+        "hat",
+        "hat dieu",
+        "oc cho",
+        "hanh nhan",
+        "nuts",
+        "almond",
+        "cashew"
+      ],
+      "allergen": true,
+      "allergenClaims": [
+        "ALG-016"
+      ],
+      "rules": [
+        {
+          "country": "UK",
+          "kind": "ready",
+          "from": 26,
+          "note": {
+            "vi": "Chỉ dạng xay mịn hoặc bơ hạt từ ~6 tháng.",
+            "en": "Only finely ground or as nut butter, from ~6 months."
+          },
+          "claims": [
+            "ALG-016"
+          ]
+        },
+        {
+          "country": "JP",
+          "kind": "avoid",
+          "until": 260,
+          "note": {
+            "vi": "Không cho trẻ dưới 5 tuổi ăn đậu, hạt cứng nguyên hạt (gây hóc).",
+            "en": "No hard beans or whole nuts under 5 years (choking)."
+          },
+          "claims": [
+            "SAF-008"
+          ]
+        },
+        {
+          "country": "VN",
+          "kind": "caution",
+          "note": {
+            "vi": "Tránh các loại hạt có thể gây hóc, nghẹn.",
+            "en": "Avoid nuts that can cause choking."
+          },
+          "claims": [
+            "SAF-003"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wheat",
+      "name": {
+        "vi": "Lúa mì (bánh mì, mì, nui)",
+        "en": "Wheat (bread, noodles, pasta)"
+      },
+      "aliases": [
+        "lua mi",
+        "banh mi",
+        "mi",
+        "nui",
+        "gluten",
+        "wheat",
+        "bread",
+        "pasta"
+      ],
+      "allergen": true,
+      "allergenClaims": [
+        "ALG-016",
+        "ALG-007",
+        "ALG-024"
+      ],
+      "rules": [
+        {
+          "country": "UK",
+          "kind": "ready",
+          "from": 26,
+          "note": {
+            "vi": "Gluten (lúa mì) dễ gây dị ứng; có thể cho ăn từ ~6 tháng, từng loại một.",
+            "en": "Gluten (wheat) is an allergen; can be introduced from ~6 months, one at a time."
+          },
+          "claims": [
+            "ALG-016"
+          ]
+        },
+        {
+          "country": "VN",
+          "kind": "ready",
+          "from": 52,
+          "note": {
+            "vi": "12–23 tháng: mì, nui mềm cắt 2–3 cm; bánh mì bỏ vỏ cứng.",
+            "en": "12–23 months: soft noodles cut 2–3 cm; bread without crust."
+          },
+          "claims": [
+            "TEX-011"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sesame",
+      "name": {
+        "vi": "Vừng (mè)",
+        "en": "Sesame"
+      },
+      "aliases": [
+        "vung",
+        "me",
+        "sesame"
+      ],
+      "allergen": true,
+      "allergenClaims": [
+        "ALG-016"
+      ],
+      "rules": [
+        {
+          "country": "UK",
+          "kind": "ready",
+          "from": 26,
+          "note": {
+            "vi": "Dễ gây dị ứng; từ ~6 tháng, dạng xay mịn.",
+            "en": "Allergen; from ~6 months, finely ground."
+          },
+          "claims": [
+            "ALG-016"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "potato-carrot",
+      "name": {
+        "vi": "Khoai tây, cà rốt (nấu chín)",
+        "en": "Potato, carrot (cooked)"
+      },
+      "aliases": [
+        "khoai tay",
+        "ca rot",
+        "rau cu",
+        "potato",
+        "carrot",
+        "vegetables"
+      ],
+      "allergen": false,
+      "rules": [
+        {
+          "country": "WHO",
+          "kind": "ready",
+          "from": 26,
+          "note": {
+            "vi": "Rau và trái cây nên ăn hằng ngày.",
+            "en": "Fruit and vegetables should be eaten daily."
+          },
+          "claims": [
+            "FOD-007"
+          ]
+        },
+        {
+          "country": "JP",
+          "kind": "ready",
+          "from": 22,
+          "note": {
+            "vi": "Sau cháo: khoai tây, cà rốt, rau, trái cây.",
+            "en": "After porridge: potato, carrot, vegetables, fruit."
+          },
+          "claims": [
+            "FOD-001"
+          ]
+        }
+      ],
+      "warnings": [
+        {
+          "note": {
+            "vi": "Cà rốt sống, củ quả cứng gây hóc.",
+            "en": "Raw carrot and hard vegetables are a choking risk."
+          },
+          "claims": [
+            "SAF-003"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pumpkin-banana",
+      "name": {
+        "vi": "Bí đỏ, chuối",
+        "en": "Pumpkin, banana"
+      },
+      "aliases": [
+        "bi do",
+        "chuoi",
+        "pumpkin",
+        "banana",
+        "chao bi do"
+      ],
+      "allergen": false,
+      "rules": [
+        {
+          "country": "WHO",
+          "kind": "ready",
+          "from": 26,
+          "note": {
+            "vi": "Rau và trái cây nên ăn hằng ngày.",
+            "en": "Fruit and vegetables should be eaten daily."
+          },
+          "claims": [
+            "FOD-007"
+          ]
+        },
+        {
+          "country": "VN",
+          "kind": "ready",
+          "from": 31,
+          "note": {
+            "vi": "7–8 tháng: chuối, bí đỏ hấp nghiền; 9–11 tháng: chuối chín tự bốc ăn.",
+            "en": "7–8 months: mashed steamed pumpkin or banana; 9–11 months: ripe banana as finger food."
+          },
+          "claims": [
+            "TEX-011",
+            "MTH-005"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yogurt",
+      "name": {
+        "vi": "Sữa chua",
+        "en": "Yogurt"
+      },
+      "aliases": [
+        "sua chua",
+        "yogurt",
+        "yoghurt"
+      ],
+      "allergen": true,
+      "allergenClaims": [
+        "ALG-016",
+        "ALG-007"
+      ],
+      "rules": [
+        {
+          "country": "JP",
+          "kind": "ready",
+          "from": 31,
+          "note": {
+            "vi": "Có thể dùng sữa chua khi ăn dặm tiến triển.",
+            "en": "Yogurt can be used as weaning progresses."
+          },
+          "claims": [
+            "FOD-002"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cheese",
+      "name": {
+        "vi": "Phô mai",
+        "en": "Cheese"
+      },
+      "aliases": [
+        "pho mai",
+        "pho mat",
+        "cheese"
+      ],
+      "allergen": true,
+      "allergenClaims": [
+        "ALG-016",
+        "ALG-007"
+      ],
+      "rules": [
+        {
+          "country": "JP",
+          "kind": "ready",
+          "from": 31,
+          "note": {
+            "vi": "Phô mai ít muối, ít béo.",
+            "en": "Low-salt, low-fat cheese."
+          },
+          "claims": [
+            "FOD-002"
+          ]
+        },
+        {
+          "country": "VN",
+          "kind": "avoid",
+          "until": 104,
+          "note": {
+            "vi": "Dưới 2 tuổi: không dùng phô mai cứng, mặn, có nấm mốc (camembert, brie) hoặc chưa qua xử lý nhiệt.",
+            "en": "Under 2 years: no hard, salty, mouldy (camembert, brie) or unheated cheese."
+          },
+          "claims": [
+            "SAF-006"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grapes-tomato",
+      "name": {
+        "vi": "Nho, cà chua bi",
+        "en": "Grapes, cherry tomatoes"
+      },
+      "aliases": [
+        "nho",
+        "ca chua bi",
+        "grape",
+        "cherry tomato"
+      ],
+      "allergen": false,
+      "rules": [
+        {
+          "country": "JP",
+          "kind": "caution",
+          "note": {
+            "vi": "Cắt làm 4 hoặc nấu mềm.",
+            "en": "Cut into quarters or cook soft."
+          },
+          "claims": [
+            "SAF-008"
+          ]
+        },
+        {
+          "country": "VN",
+          "kind": "caution",
+          "note": {
+            "vi": "Quả nhỏ tròn trơn dễ gây hóc; luôn giám sát khi ăn.",
+            "en": "Small round slippery fruit can cause choking; always supervise."
+          },
+          "claims": [
+            "SAF-003"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sticky-rice",
+      "name": {
+        "vi": "Xôi, bánh nếp",
+        "en": "Sticky (glutinous) rice foods"
+      },
+      "aliases": [
+        "xoi",
+        "nep",
+        "banh nep",
+        "banh day",
+        "sticky rice",
+        "mochi"
+      ],
+      "allergen": false,
+      "rules": [
+        {
+          "country": "VN",
+          "kind": "caution",
+          "note": {
+            "vi": "Thức ăn đặc, dẻo, dính từ bột nếp có thể gây sặc, nghẹn.",
+            "en": "Thick, sticky glutinous-rice foods can cause choking."
+          },
+          "claims": [
+            "SAF-003"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salt-fish-sauce",
+      "name": {
+        "vi": "Muối, nước mắm, hạt nêm",
+        "en": "Salt, fish sauce, stock"
+      },
+      "aliases": [
+        "muoi",
+        "nuoc mam",
+        "hat nem",
+        "gia vi",
+        "nem",
+        "salt",
+        "fish sauce",
+        "seasoning"
+      ],
+      "allergen": false,
+      "rules": [
+        {
+          "country": "WHO",
+          "kind": "limit",
+          "note": {
+            "vi": "Không cho trẻ ăn thực phẩm nhiều muối.",
+            "en": "Foods high in salt should not be eaten."
+          },
+          "claims": [
+            "SEA-008"
+          ]
+        },
+        {
+          "country": "UK",
+          "kind": "avoid",
+          "until": 52,
+          "note": {
+            "vi": "Không thêm muối vào thức ăn hay nước nấu (kể cả viên súp).",
+            "en": "No salt in food or cooking water (incl. stock cubes)."
+          },
+          "claims": [
+            "SEA-007"
+          ]
+        },
+        {
+          "country": "JP",
+          "kind": "limit",
+          "note": {
+            "vi": "Lúc bắt đầu không cần; về sau nếu dùng thì thật nhạt.",
+            "en": "None at the start; later, very light if used."
+          },
+          "claims": [
+            "SEA-001",
+            "SEA-002"
+          ]
+        },
+        {
+          "country": "VN",
+          "kind": "limit",
+          "note": {
+            "vi": "Lúc bắt đầu không cần; dưới 1 tuổi hạn chế nước mắm, gia vị mặn, chỉ nêm nhạt.",
+            "en": "None at the start; under 1 year limit fish sauce and salty seasoning, very light only."
+          },
+          "claims": [
+            "SEA-003",
+            "SEA-004",
+            "SEA-005"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sugar",
+      "name": {
+        "vi": "Đường",
+        "en": "Sugar"
+      },
+      "aliases": [
+        "duong",
+        "ngot",
+        "sugar"
+      ],
+      "allergen": false,
+      "rules": [
+        {
+          "country": "WHO",
+          "kind": "limit",
+          "note": {
+            "vi": "Không thực phẩm nhiều đường, không đồ uống có đường, không chất tạo ngọt.",
+            "en": "No high-sugar foods, sugary drinks or sweeteners."
+          },
+          "claims": [
+            "SEA-008"
+          ]
+        },
+        {
+          "country": "UK",
+          "kind": "avoid",
+          "until": 52,
+          "note": {
+            "vi": "Không thêm đường (gây sâu răng).",
+            "en": "No added sugar (tooth decay)."
+          },
+          "claims": [
+            "SEA-007"
+          ]
+        },
+        {
+          "country": "VN",
+          "kind": "limit",
+          "note": {
+            "vi": "Tránh cho thêm đường vào thức ăn, đồ uống tự nấu.",
+            "en": "Avoid adding sugar to home-made food and drinks."
+          },
+          "claims": [
+            "SEA-009"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "juice",
+      "name": {
+        "vi": "Nước ép trái cây",
+        "en": "Fruit juice"
+      },
+      "aliases": [
+        "nuoc ep",
+        "nuoc trai cay",
+        "juice"
+      ],
+      "allergen": false,
+      "rules": [
+        {
+          "country": "WHO",
+          "kind": "limit",
+          "note": {
+            "vi": "Hạn chế nước ép trái cây 100%.",
+            "en": "Limit 100% fruit juice."
+          },
+          "claims": [
+            "SEA-008"
+          ]
+        },
+        {
+          "country": "UK",
+          "kind": "caution",
+          "note": {
+            "vi": "Tránh đồ uống ngọt, kể cả nước ép trái cây.",
+            "en": "Avoid sweet drinks, including fruit juice."
+          },
+          "claims": [
+            "WAT-005"
+          ]
+        },
+        {
+          "country": "JP",
+          "kind": "caution",
+          "note": {
+            "vi": "Trước khi ăn dặm, nước ép không có lợi ích dinh dưỡng.",
+            "en": "Before weaning, juice has no nutritional benefit."
+          },
+          "claims": [
+            "SOL-008"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "name": {
+        "vi": "Nước lọc",
+        "en": "Water"
+      },
+      "aliases": [
+        "nuoc",
+        "nuoc loc",
+        "nuoc dun soi",
+        "water"
+      ],
+      "allergen": false,
+      "rules": [
+        {
+          "country": "UK",
+          "kind": "ready",
+          "from": 26,
+          "note": {
+            "vi": "Từ ~6 tháng, cho uống từng ngụm bằng cốc trong bữa ăn.",
+            "en": "From ~6 months, sips from a cup with meals."
+          },
+          "claims": [
+            "WAT-004"
+          ]
+        },
+        {
+          "country": "VN",
+          "kind": "ready",
+          "from": 26,
+          "note": {
+            "vi": "6–8 tháng 50–100 ml/ngày; 9–11 tháng 120–180 ml; 12–23 tháng 250–350 ml (nước đun sôi để nguội).",
+            "en": "6–8 months 50–100 ml/day; 9–11 months 120–180 ml; 12–23 months 250–350 ml (cooled boiled water)."
+          },
+          "claims": [
+            "WAT-001",
+            "WAT-002",
+            "WAT-003"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rice-drink",
+      "name": {
+        "vi": "Sữa gạo",
+        "en": "Rice drink (rice milk)"
+      },
+      "aliases": [
+        "sua gao",
+        "rice milk",
+        "rice drink"
+      ],
+      "allergen": false,
+      "rules": [
+        {
+          "country": "UK",
+          "kind": "avoid",
+          "until": 260,
+          "note": {
+            "vi": "Không dùng thay sữa cho trẻ dưới 5 tuổi (có thể chứa nhiều asen).",
+            "en": "Not instead of milk under 5 years (may contain too much arsenic)."
+          },
+          "claims": [
+            "SAF-007"
+          ]
+        }
+      ]
+    }
+  ]
+}

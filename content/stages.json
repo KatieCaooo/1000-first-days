@@ -1,0 +1,267 @@
+{
+  "_note": "Week bands for the weekly card. 'from'/'to' are WEEK OF LIFE (1-based: week 1 = days 0-6). A band starts at the week that contains the month boundary (month = 30.44 days): 6m = day 183 -> week 27, 7m = day 213 -> week 31, 9m -> 40, 10m -> 44, 12m -> 53, 15m -> 66. Headlines must only restate claims listed in 'claims'.",
+  "stages": [
+    {
+      "id": "w1",
+      "from": 1,
+      "to": 1,
+      "title": {
+        "vi": "Tuần đầu đời",
+        "en": "First week"
+      },
+      "headline": {
+        "vi": "Bú theo nhu cầu · sữa công thức 30–60 ml mỗi CỮ, 8–12 cữ/ngày",
+        "en": "Feed on demand · formula 30–60 ml per FEED, 8–12 feeds a day"
+      },
+      "claims": [
+        "MLK-001",
+        "MLK-005",
+        "MLK-006"
+      ],
+      "breast": {
+        "headline": {
+          "vi": "Bú mẹ theo nhu cầu, nhất là những ngày đầu · để ý dấu hiệu đói (khóc là dấu hiệu muộn)",
+          "en": "Breastfeed on demand, especially in the early days · watch for hunger signs (crying is a late sign)"
+        },
+        "claims": [
+          "MLK-013",
+          "MLK-015",
+          "MLK-001"
+        ]
+      }
+    },
+    {
+      "id": "m1",
+      "from": 2,
+      "to": 8,
+      "title": {
+        "vi": "1–2 tháng",
+        "en": "1–2 months"
+      },
+      "headline": {
+        "vi": "Sữa công thức ~150–200 ml × kg mỗi NGÀY · cuối tháng 1: 90–120 ml mỗi CỮ",
+        "en": "Formula ~150–200 ml × kg per DAY · end of month 1: 90–120 ml per FEED"
+      },
+      "claims": [
+        "MLK-007",
+        "MLK-010"
+      ],
+      "breast": {
+        "headline": {
+          "vi": "Bú theo nhu cầu · đủ sữa: bé tăng cân, ~6 tã ướt/ngày",
+          "en": "Feed on demand · enough milk: weight gain, around 6 wet nappies a day"
+        },
+        "claims": [
+          "MLK-013",
+          "MLK-014"
+        ]
+      }
+    },
+    {
+      "id": "m2-4",
+      "from": 9,
+      "to": 17,
+      "title": {
+        "vi": "2–4 tháng",
+        "en": "2–4 months"
+      },
+      "headline": {
+        "vi": "Nhịp bú dần ổn định · tối đa thường ~960 ml sữa công thức/NGÀY",
+        "en": "Feeding rhythm settles · formula usually ≤ ~960 ml per DAY"
+      },
+      "claims": [
+        "MLK-003",
+        "MLK-007",
+        "MLK-009"
+      ],
+      "breast": {
+        "headline": {
+          "vi": "Nhịp bú dần ổn định (từ ~6–8 tuần) · xem đủ sữa qua cân nặng, tã, tâm trạng của bé",
+          "en": "Feeding rhythm settles (from ~6–8 weeks) · judge enough milk by growth, nappies and mood"
+        },
+        "claims": [
+          "MLK-003",
+          "MLK-002",
+          "MLK-013"
+        ]
+      }
+    },
+    {
+      "id": "m4-5",
+      "from": 18,
+      "to": 21,
+      "title": {
+        "vi": "4–5 tháng",
+        "en": "4–5 months"
+      },
+      "headline": {
+        "vi": "Chưa ăn dặm · bắt đầu để ý dấu hiệu sẵn sàng",
+        "en": "No solids yet · start watching for readiness signs"
+      },
+      "claims": [
+        "SOL-003",
+        "SOL-002",
+        "SOL-006"
+      ]
+    },
+    {
+      "id": "m5-6",
+      "from": 22,
+      "to": 26,
+      "title": {
+        "vi": "5–6 tháng",
+        "en": "5–6 months"
+      },
+      "headline": {
+        "vi": "WHO: bắt đầu ăn dặm khi tròn 6 tháng (180 ngày) · Nhật: có thể bắt đầu từ 5–6 tháng",
+        "en": "WHO: start solids at 6 months (180 days) · Japan: may start at 5–6 months"
+      },
+      "claims": [
+        "SOL-003",
+        "SOL-001"
+      ]
+    },
+    {
+      "id": "m6",
+      "from": 27,
+      "to": 30,
+      "title": {
+        "vi": "6 tháng: bắt đầu ăn dặm",
+        "en": "6 months: first foods"
+      },
+      "headline": {
+        "vi": "Sữa vẫn là chính · 1 bữa/ngày, từng thìa nhỏ · nghiền mịn → lợn cợn",
+        "en": "Milk is still the main food · 1 meal a day, a spoon at a time · smooth → lumpy"
+      },
+      "claims": [
+        "MLK-016",
+        "SOL-010",
+        "SOL-014",
+        "TEX-009"
+      ]
+    },
+    {
+      "id": "m7-8",
+      "from": 31,
+      "to": 39,
+      "title": {
+        "vi": "7–8 tháng",
+        "en": "7–8 months"
+      },
+      "headline": {
+        "vi": "2 bữa/ngày · mềm nghiền được bằng lưỡi · sữa công thức ~600 ml/NGÀY (tham khảo)",
+        "en": "2 meals a day · soft enough to mash with the tongue · formula ~600 ml per DAY (guide)"
+      },
+      "claims": [
+        "SOL-011",
+        "SOL-014",
+        "TEX-002",
+        "MLK-017"
+      ],
+      "breast": {
+        "headline": {
+          "vi": "2 bữa/ngày · mềm nghiền được bằng lưỡi · bé bú mẹ tự điều chỉnh cữ bú theo lượng ăn",
+          "en": "2 meals a day · soft enough to mash with the tongue · breastfed babies adjust their feeds to how much they eat"
+        },
+        "claims": [
+          "SOL-011",
+          "TEX-002",
+          "MLK-017"
+        ]
+      }
+    },
+    {
+      "id": "m9",
+      "from": 40,
+      "to": 43,
+      "title": {
+        "vi": "9 tháng",
+        "en": "9 months"
+      },
+      "headline": {
+        "vi": "3 bữa/ngày · nghiền được bằng lợi · bắt đầu tự bốc ăn",
+        "en": "3 meals a day · soft enough to mash with the gums · hand-feeding begins"
+      },
+      "claims": [
+        "SOL-012",
+        "SOL-015",
+        "TEX-003",
+        "MTH-001"
+      ]
+    },
+    {
+      "id": "m10-11",
+      "from": 44,
+      "to": 52,
+      "title": {
+        "vi": "10–11 tháng",
+        "en": "10–11 months"
+      },
+      "headline": {
+        "vi": "Khoảng 3 cữ sữa/ngày · sữa công thức ~400 ml/NGÀY (tham khảo) · thức ăn thái nhỏ",
+        "en": "About 3 milk feeds a day · formula ~400 ml per DAY (guide) · chopped foods"
+      },
+      "claims": [
+        "MLK-018",
+        "TEX-010"
+      ],
+      "breast": {
+        "headline": {
+          "vi": "Có thể còn khoảng 3 cữ sữa/ngày · thức ăn thái nhỏ, bốc tay",
+          "en": "May be down to about 3 milk feeds a day · chopped and finger foods"
+        },
+        "claims": [
+          "MLK-018",
+          "TEX-010"
+        ]
+      }
+    },
+    {
+      "id": "m12-15",
+      "from": 53,
+      "to": 65,
+      "title": {
+        "vi": "12–15 tháng",
+        "en": "12–15 months"
+      },
+      "headline": {
+        "vi": "3 bữa chính + bữa phụ · không cần sữa công thức · sữa bò làm đồ uống",
+        "en": "3 meals + snacks · formula no longer needed · cow's milk as a drink"
+      },
+      "claims": [
+        "SOL-028",
+        "MLK-030",
+        "SOL-013"
+      ],
+      "breast": {
+        "headline": {
+          "vi": "3 bữa chính + bữa phụ · tiếp tục bú mẹ · sữa bò làm đồ uống",
+          "en": "3 meals + snacks · keep breastfeeding · cow's milk as a drink"
+        },
+        "claims": [
+          "SOL-028",
+          "MLK-035",
+          "SOL-013"
+        ]
+      }
+    },
+    {
+      "id": "m15-18",
+      "from": 66,
+      "to": 78,
+      "title": {
+        "vi": "15–18 tháng",
+        "en": "15–18 months"
+      },
+      "headline": {
+        "vi": "Ăn cùng gia đình, cắt nhỏ, nêm nhạt · tiếp tục bú mẹ đến 2 tuổi hoặc lâu hơn",
+        "en": "Family food, cut small, lightly seasoned · breastfeeding can continue to 2 years or beyond"
+      },
+      "claims": [
+        "SOL-028",
+        "MLK-035",
+        "OTH-001"
+      ]
+    }
+  ]
+}

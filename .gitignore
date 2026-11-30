@@ -1,0 +1,9 @@
+.DS_Store
+node_modules/
+app/dist/
+app/dev-dist/
+app/src/generated/
+*.log
+# Source PDFs: link to the official URLs instead of redistributing them
+*.pdf
+*.tsbuildinfo
