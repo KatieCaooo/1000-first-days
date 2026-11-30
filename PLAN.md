@@ -364,7 +364,7 @@ From **JSPACI 鶏卵アレルギー発症予防に関する提言 (2017-06-16)**
 ### 17.2 Easy to use
 - **One-handed:** bottom navigation, big tap targets (≥ 44 px), key actions within thumb reach.
 - **Bottom tabs (4):** 🏠 This week · 🔍 Search · 📅 Weeks (timeline) · ⚙️ Settings (child profile, theme, language, disclaimer, sources).
-- **This-week card:** short headline first ("2 meals a day · tongue-mashable texture"), details folded below; each line has a small 📚 tap for the source.
+- **This-week card:** key numbers first (milk ml/day · meals/day · ml per meal · texture), then "Mỗi ngày của bé" as flowing paragraphs, details folded below; sources as [n] markers + numbered list. *(Updated v0.4.)*
 - **Week picker:** horizontal swipe of week chips, current week highlighted; banner when viewing another week (§16.4).
 - **Plain language**, short sentences; numbers always with units (per feed / per day / per meal).
 - **Onboarding in 3 steps:** language → baby's name and birthday (+ premature? due date) → disclaimer. Theme picker can be part of step 2.
@@ -433,7 +433,7 @@ Code in **`app/`** (see `app/README.md`). React + TypeScript + Vite PWA.
 
 **Built:**
 - Onboarding: language → baby (name, birthday, premature + due date, feeding type, eczema, theme) → disclaimer (versioned); "skip, just browse" option
-- **This week**: week picker 1–78, "viewing another week" banner, stage headline (cites claims), claims grouped by topic; top-priority source shown, others under "Other guidelines (n)"; every claim → source sheet (title, printed + PDF page + section, quote, link "needs internet", VI-review note)
+- **This week**: week picker 1–78, "viewing another week" banner, stage headline (cites claims; replaced by key-number tiles in v0.4), claims grouped by topic; top-priority source shown, others under "Other guidelines (n)"; every claim → source sheet (title, printed + PDF page + section, quote, link "needs internet", VI-review note)
 - **Search**: offline, accent-insensitive, word-start matching, synonyms; food list with age-aware badges; weeks; facts
 - **Food sheet**: per-source verdicts; allergen badge; warnings; **"Sources differ"** badge when any source is stricter (safety rule)
 - **Allergy tab**: "the app does not test for allergies" notice, 6-step new-food guide, symptoms, allergen list, **new-food diary** (on device, next new food date), emergency button
@@ -476,7 +476,7 @@ Code in **`app/`** (see `app/README.md`). React + TypeScript + Vite PWA.
 8. Add VI / JA translations of `statement_en`
 
 ### v0.2 (2026-11-30)
-- **Breastfed summaries:** `stages.json` stages can have a `breast` variant (headline + claims) with no formula amounts; shown only when profile feeding = breast (mixed/formula keep the default). Added for w1, m1, m2-4, m7-8, m10-11, m12-15. Test: no breastfed headline contains "formula"/"công thức"/"ml".
+- *(Superseded in v0.4 by `keys`.)* **Breastfed summaries:** `stages.json` stages can have a `breast` variant (headline + claims) with no formula amounts; shown only when profile feeding = breast (mixed/formula keep the default). Added for w1, m1, m2-4, m7-8, m10-11, m12-15. Test: no breastfed headline contains "formula"/"công thức"/"ml".
 - **Month wording:** food badges say "Tránh đến 12 tháng" / "Từ 6 tháng" / "Tránh đến 5 tuổi" instead of week numbers (`weeksToAge()` in content.ts; test checks every rule week maps to a month/year).
 - **Vietnamese review sheet:** `review/vi-review.csv` (268 rows: 151 claims, stage titles/headlines, food names/rules/warnings). Columns: kind, id, country, english, vietnamese_draft, your_fix, comment. Opens in Excel/Numbers/Google Sheets (UTF-8 BOM). After review, corrections are merged back into claims.csv / content JSON and vi_status set to `reviewed`.
 - **Git:** repo initialised at project root, nothing committed yet. `.gitignore` excludes node_modules, dist, generated content, and source PDFs (link to official URLs instead of redistributing).
@@ -499,3 +499,11 @@ Code in **`app/`** (see `app/README.md`). React + TypeScript + Vite PWA.
 - **All 151 claims rewritten** (VI + EN) as natural sentences: same numbers, same meaning, no country prefixes (the source tag shows it), no ALL-CAPS. Quotes, locations and links unchanged. vi_status stays `needs_review`.
 - **Hero card = key numbers, not slogans** (user: "đừng ghi mấy câu chung chung"): `keys` in stages.json replaces `headline`/`breast`. From 6 months every stage shows **milk per day (ml) · solid meals per day · ml per meal · texture**; before 6 months: per-feed ml / feeds per day / ml×kg rule / "no solids yet". Each value is cited; breastfed babies see breast-milk rows only (VN Bảng 8 ml/day applies to breast milk too). The "Coming up" card shows the next stage's numbers.
 - Tests updated (27): every stage ≥ 6 months has the 4 key facts with ml; breastfed sees no formula rows.
+- **v0.4.1:** "Mỗi ngày của bé" rendered as 3 flowing paragraphs (🍼 Sữa · 🥣 Ăn dặm · 💧 Gia vị & nước uống) with [n] markers and one numbered source list at the bottom, instead of one labelled sentence per row (user: "mỗi phần 1 câu, đọc rất khó chịu"). Mixed/unknown feeding: rows prefixed "Nếu bé bú mẹ: / Nếu bé bú sữa công thức:".
+
+**Writing rules (from user feedback, v0.3–v0.4):**
+1. Concrete numbers over slogans: every stage says how much milk per day, how many meals, how much per meal, what texture.
+2. Natural, flowing paragraphs: never a list of one-sentence fragments, no "·"-joined phrases, no ALL CAPS.
+3. Sources sit under the text as numbered references [n], not interleaved chips after every sentence.
+4. Nothing unsourced: every sentence must be backed by a cited claim; soft "filler" phrases count too.
+

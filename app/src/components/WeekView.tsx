@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { byPriority, claimById, claimsForAge, formulaPerDay, planFor, stageForWeek, keysFor, stages, type Claim, type PlanRow, type Stage } from '../lib/content';
 import { MAX_WEEK } from '../lib/age';
 import { useApp } from '../lib/appContext';
-import { KEY_LABEL, PLAN_LABEL, TOPIC_LABEL, TOPIC_ORDER } from '../lib/i18n';
+import { KEY_LABEL, TOPIC_LABEL, TOPIC_ORDER } from '../lib/i18n';
 import { CountryTag } from './ClaimItem';
 
 const SERIOUS = new Set(['warning', 'emergency', 'safety', 'limit']);
@@ -170,32 +170,47 @@ function FormulaCalc() {
   );
 }
 
-function PlanItem({ row }: { row: PlanRow }) {
-  const { lang, tr, profile } = useApp();
-  const label = PLAN_LABEL[row.k];
-  const showFor = row.for !== 'all' && (!profile || profile.feeding === 'mixed');
-  return (
-    <li className="plan-row">
-      <span className="plan-icon" aria-hidden>{label.icon}</span>
-      <div>
-        <div className="plan-label">
-          {label[lang]}
-          {showFor && <span className="tag">{tr(row.for === 'breast' ? 'planBreast' : 'planFormula')}</span>}
-        </div>
-        <p>{row.text[lang]} <Cites ids={row.claims} /></p>
-        {row.calc === 'perKg' && <FormulaCalc />}
-      </div>
-    </li>
-  );
-}
+const PLAN_GROUPS: { id: 'milk' | 'food' | 'drink'; keys: string[] }[] = [
+  { id: 'milk', keys: ['milk', 'feeds', 'enough', 'hunger'] },
+  { id: 'food', keys: ['solids', 'ready', 'meals', 'amount', 'portion', 'texture', 'foods', 'method', 'milestone'] },
+  { id: 'drink', keys: ['seasoning', 'water', 'drinks'] },
+];
 
+/** "Your baby's day" as a few flowing paragraphs, with [n] markers and one source list at the bottom. */
 function PlanCard({ stage }: { stage: Stage }) {
-  const { tr, profile } = useApp();
+  const { lang, tr, profile, openClaim } = useApp();
   const rows = planFor(stage, profile?.feeding);
+  const showFor = !profile || profile.feeding === 'mixed';
+  const num = new Map(rows.map((r, i) => [r, i + 1]));
+  const groups = PLAN_GROUPS.map((g) => ({ ...g, rows: rows.filter((r) => g.keys.includes(r.k)) })).filter((g) => g.rows.length);
+  const countriesOf = (r: PlanRow) => [...new Set(r.claims.map((id) => claimById.get(id)!.country))];
   return (
     <section className="card plan">
       <h3>📋 {tr('planTitle')}</h3>
-      <ul className="plan-list">{rows.map((r, i) => <PlanItem key={i} row={r} />)}</ul>
+      {groups.map((g) => (
+        <div key={g.id} className="plan-group">
+          <h4>{tr(g.id === 'milk' ? 'groupMilk' : g.id === 'food' ? 'groupFood' : 'groupDrink')}</h4>
+          <p className="topic-para">
+            {g.rows.map((r) => (
+              <span key={num.get(r)}>
+                {showFor && r.for !== 'all' && <em>{tr(r.for === 'breast' ? 'ifBreast' : 'ifFormula')} </em>}
+                {r.text[lang]}
+                <sup><button className="ref" onClick={() => openClaim(r.claims.join(','))}>[{num.get(r)}]</button></sup>{' '}
+              </span>
+            ))}
+          </p>
+          {g.rows.some((r) => r.calc === 'perKg') && <FormulaCalc />}
+        </div>
+      ))}
+      <ol className="refs">
+        {rows.map((r) => (
+          <li key={num.get(r)}>
+            <button className="ref-line" onClick={() => openClaim(r.claims.join(','))}>
+              <span className="ref-n">[{num.get(r)}]</span> {countriesOf(r).map((c) => <CountryTag key={c} country={c} />)}
+            </button>
+          </li>
+        ))}
+      </ol>
     </section>
   );
 }

@@ -3,6 +3,11 @@ import type { Lang } from './content';
 export const DISCLAIMER_VERSION = '0.1';
 
 const STR = {
+  groupMilk: { vi: '🍼 Sữa', en: '🍼 Milk' },
+  groupFood: { vi: '🥣 Ăn dặm', en: '🥣 Solids' },
+  groupDrink: { vi: '💧 Gia vị & nước uống', en: '💧 Seasoning & drinks' },
+  ifBreast: { vi: 'Nếu bé bú mẹ:', en: 'If breastfed:' },
+  ifFormula: { vi: 'Nếu bé bú sữa công thức:', en: 'If formula-fed:' },
   planTitle: { vi: 'Mỗi ngày của bé', en: "Your baby's day" },
   planBreast: { vi: 'Bú mẹ', en: 'Breastfed' },
   planFormula: { vi: 'Sữa công thức', en: 'Formula' },

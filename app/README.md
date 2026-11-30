@@ -14,7 +14,7 @@ npm run preview   # serve dist/ (http://localhost:4173); open on a phone via you
 ## Where the content comes from
 `npm run content` (runs automatically before dev/test/build) builds `src/generated/content.json` from:
 - `../claims.csv`: every fact, with source, printed page + PDF page + section, verbatim quote, VI/EN text
-- `../content/stages.json`: weekly headlines (each cites claim IDs)
+- `../content/stages.json`: per stage, `keys` (hero numbers: milk ml/day, meals, ml per meal, texture) and `plan` (the "Mỗi ngày của bé" paragraphs: milk / solids / seasoning & drinks). Every entry cites claim IDs; `for` = all | breast | formula
 - `../content/foods.json`: "Can my baby eat…?" rules, allergen flags, warnings (each cites claim IDs)
 
 The build **fails** if a stage or food cites a claim ID that doesn't exist. **Edit content in those files, never in `src/generated/`.**
